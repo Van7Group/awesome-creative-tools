@@ -1,0 +1,4673 @@
+{
+ "source": "https://github.com/Van7Group/van7-storage/tree/ac6904b2ef749510c66e6dfbe74155de0eca8d95",
+ "categories": {
+  "ai_avatar": "Avatars & Deepfakes",
+  "ai_image": "AI Images",
+  "ai_video": "AI Video",
+  "ai_voice": "Voice & Transcription",
+  "design": "Design",
+  "design_anim": "Animations",
+  "design_fonts": "Fonts",
+  "design_icons": "Icons",
+  "design_maps": "Maps",
+  "design_tools": "Tools",
+  "design_ui": "UI Libraries",
+  "media": "Media",
+  "media_comp": "Compression",
+  "media_down": "Torrents & Downloads",
+  "media_img": "Images",
+  "media_ocr": "OCR",
+  "media_video": "Video Editing"
+ },
+ "items": [
+  {
+   "cat": "design_fonts",
+   "desc": "Free font library from Indian Type Foundry: quality display and text typefaces with a licence that allows commercial use.",
+   "id": 16,
+   "name": "FontsShare",
+   "url": "https://www.fontshare.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "A gallery of working CTA elements and sections for website conversion",
+   "id": 18,
+   "name": "CTA Gallery",
+   "url": "https://www.cta.gallery/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "A library of open-source UI components: buttons, cards, toggles",
+   "id": 19,
+   "name": "Universe IO",
+   "url": "https://uiverse.io/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Design research library: browse real product interfaces and patterns by element to copy proven layouts into your own work.",
+   "id": 21,
+   "name": "Lazyweb",
+   "url": "https://www.lazyweb.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "AI-powered video retrieval and clipping: describe what you need and the tool finds and cuts the matching fragments from long footage.",
+   "id": 41,
+   "name": "PreenCut",
+   "url": "https://github.com/roothch/PreenCut",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_down",
+   "desc": "Adobe After Effects for motion graphics, compositing and visual effects. The product page covers the current release.",
+   "id": 47,
+   "name": "Adobe After Effects 2025",
+   "url": "https://www.adobe.com/products/aftereffects.html"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Browser video editor with an AI copilot built on Remotion: cut, caption and export timeline projects conversationally.",
+   "id": 57,
+   "name": "Video Editor",
+   "url": "https://github.com/trykimu/videoeditor",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Real-time AI engine: voice synthesis and voice changing on the fly",
+   "id": 58,
+   "name": "SuperTonic",
+   "url": "https://github.com/supertone-inc/supertonic",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Open SVG library of 7600+ brand and cloud logos, searchable and available via npm, CDN, CLI and React components.",
+   "id": 61,
+   "name": "SVG",
+   "url": "https://github.com/glincker/thesvg",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Screen recorder that produces polished demo videos with automatic zoom, cursor effects and motion, no editing needed.",
+   "id": 63,
+   "name": "Recordly",
+   "url": "https://github.com/webadderall/Recordly",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_maps",
+   "desc": "Map components built on MapLibre GL and styled with Tailwind CSS, compatible with shadcn/ui and easy to theme.",
+   "id": 68,
+   "name": "Mapcn",
+   "url": "https://www.mapcn.dev/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Agent skills, prompt library and workspace for generating UGC-style ad videos through the Arcads API.",
+   "id": 76,
+   "name": "Arcards Claude Code",
+   "url": "https://github.com/krusemediallc/arcads-claude-code",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Voice changer for Windows that modifies the microphone signal in real time for calls, games and streaming.",
+   "id": 79,
+   "name": "Clownfish",
+   "url": "https://clownfish-translator.com/voicechanger/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Suite of AI design agents that produce logos, banners, videos and copy from a single brief, choosing models per task.",
+   "id": 87,
+   "name": "Designs AI",
+   "url": "https://designs.ai/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Library of millions of real product UI screenshots with AI-readable DESIGN.md files to compare colours, type and spacing.",
+   "id": 88,
+   "name": "Refero Design",
+   "url": "https://styles.refero.design/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Open-source, local-first AI design workspace for prototypes, dashboards, motion and websites, with collaborative editing.",
+   "id": 89,
+   "name": "Open Design",
+   "url": "https://github.com/nexu-io/open-design",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Overview of Google's AI video generation products, including Veo models and where to access them.",
+   "id": 90,
+   "name": "Google AI Videos",
+   "url": "https://docs.google.com/videos/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Clones a voice from about five seconds of audio and generates arbitrary speech in real time with speaker embeddings.",
+   "id": 95,
+   "name": "Real Time Voice Cloning",
+   "url": "https://github.com/CorentinJ/Real-Time-Voice-Cloning",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Collection of essential UI transitions for web apps, ready to copy or apply through a coding agent skill.",
+   "id": 144,
+   "name": "Transition Dev",
+   "url": "https://transitions.dev",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Curated list of 400+ design tools and plugins for UI, graphics, prototyping, testing and handoff.",
+   "id": 147,
+   "name": "Awesome Design Tools",
+   "url": "https://github.com/goabstract/Awesome-Design-Tools",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "Library of 263 animated React icons built with Motion: preview hover animations, search by keyword and install with the shadcn CLI.",
+   "id": 148,
+   "name": "Its Hover",
+   "url": "https://www.itshover.com/icons",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "Free open-source SVG icon set with 6500+ icons: adjustable size, colour and stroke, packaged for React, Vue, Figma and more.",
+   "id": 149,
+   "name": "Tabler Icons",
+   "url": "https://tabler.io/icons",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "Large icon library with 60,000+ icons across 10 styles and 59 categories, available as packages for designers and developers.",
+   "id": 150,
+   "name": "Huge Icons",
+   "url": "https://hugeicons.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "generation and replacement of something specific in a video: background, people, buildings, etc.",
+   "id": 198,
+   "name": "Aleph 2",
+   "url": "https://runwayml.com/product/aleph-2",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Free open-source loading animations as copy-paste HTML or drop-in web components, compatible with any modern framework.",
+   "id": 206,
+   "name": "UIBall",
+   "url": "https://uiball.com/ldrs/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Gallery of delightful micro-interactions and design details from real products, collected for UI inspiration.",
+   "id": 212,
+   "name": "Design Spells",
+   "url": "https://designspells.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Subscription library of web design assets: illustrations, 3D scenes and UI kits updated every week.",
+   "id": 213,
+   "name": "StoryTale",
+   "url": "https://storytale.io/browse",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_avatar",
+   "desc": "Video generation model from Meituan supporting text-to-video, image-to-video and long video continuation.",
+   "id": 219,
+   "name": "LongCat Video",
+   "url": "https://github.com/meituan-longcat/LongCat-Video",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "free open-source studio for generating AI images, videos, cinematic clips and lipsync",
+   "id": 238,
+   "name": "Open Generative AI",
+   "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "\"adapter\" that lets AI assistants (like Claude) control DaVinci Resolve directly",
+   "id": 241,
+   "name": "DaVinci Resolve MCP",
+   "url": "https://github.com/samuelgursky/davinci-resolve-mcp/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "free alternative to Opus Clip/Klap: takes a long YouTube video, makes a transcription via Whisper, finds \"viral\" moments (hype phrases, emotional peaks) via an LLM and cuts them into vertical shorts",
+   "id": 284,
+   "name": "AI Youtube Shorts Generator",
+   "url": "https://github.com/SamurAIGPT/AI-Youtube-Shorts-Generator",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI finds specific moments in videos from YouTube, TikTok, Vimeo or uploads; returns exact timestamp in seconds.",
+   "id": 296,
+   "name": "Find Moments",
+   "url": "https://wayin.ai/tools/find-moments/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "extensive collection of animated, interactive and fully customizable React components designed for creating memorable websites",
+   "id": 304,
+   "name": "React Bits",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "free video editor for Mac, but with a twist: you can work together with an AI agent (Claude, Cursor, etc.) right on the timeline.",
+   "id": 325,
+   "name": "Palmier Pro",
+   "url": "https://github.com/palmier-io/palmier-pro",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "open-source system that turns your AI coding assistant (Claude Code, Cursor, etc.) into a whole video production studio",
+   "id": 331,
+   "name": "OpenMontage",
+   "url": "https://github.com/calesthio/OpenMontage",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Theme editor for shadcn/ui: tweak design tokens visually, preview components and copy the CSS for Tailwind v4 projects.",
+   "id": 334,
+   "name": "TweakCN",
+   "url": "https://tweakcn.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Retro and neubrutalism UI component library for React and Next.js: components, blocks, templates and themes.",
+   "id": 335,
+   "name": "RetroUI",
+   "url": "https://retroui.dev/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Animated React components with smooth Motion transitions, drop-in compatible with shadcn/ui and Tailwind CSS.",
+   "id": 336,
+   "name": "SmoothUI",
+   "url": "https://smoothui.dev/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Registry of minimalist React components built with TypeScript, Tailwind and Motion, installable with the shadcn CLI.",
+   "id": 337,
+   "name": "UI Unlumen",
+   "url": "https://ui.unlumen.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Animated React components and page templates built on Tailwind CSS and Motion; copy-paste UI library for design engineers; MIT.",
+   "id": 338,
+   "name": "MagicUI Design",
+   "url": "https://magicui.design/",
+   "checked": "2026-12-30",
+   "github": "https://github.com/magicuidesign/magicui",
+   "license": "MIT",
+   "free": "oss"
+  },
+  {
+   "cat": "media_video",
+   "desc": "free open-source video editor that works right in the browser, with no program installation and without uploading video to the cloud",
+   "id": 341,
+   "name": "Openreel",
+   "url": "https://github.com/Augani/openreel-video",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "free program for compressing videos and images (for Windows/Mac/Linux). You drop in a heavy video file and get the same one back several times smaller, with minimal quality loss",
+   "id": 342,
+   "name": "compressO",
+   "url": "https://github.com/codeforreal1/compressO",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "free AI tool from Google Labs that turns a text description (\"make a food delivery app screen with a cart and a map\") into a ready UI mockup for a website or app",
+   "id": 344,
+   "name": "Google Stitch",
+   "url": "https://stitch.withgoogle.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "visual search tool: point your phone camera (or upload a photo) at anything",
+   "id": 345,
+   "name": "Google LENS",
+   "url": "https://lens.google/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI tool for creating videos that works as an agent. You just write by text or voice, and it comes up with the concept, characters, storyboard on its own and generates clips that can then be assembled on a timeline",
+   "id": 350,
+   "name": "Pika",
+   "url": "https://experiment.pika.art/directors-suite",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "you drop in a clip and the program recognizes speech via AI on its own and \"burns\" subtitles right into the frame",
+   "id": 369,
+   "name": "Capslap",
+   "url": "https://github.com/riseandignite/capslap",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Free library of ready-made animated web elements: copy the code, use in Framer or connect through an MCP server.",
+   "id": 370,
+   "name": "OriginKit",
+   "url": "https://www.originkit.dev/",
+   "free": "free",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "This is a logo generator: you describe your company, and AI (the Flux model) draws several logo options in the chosen style within seconds.",
+   "id": 386,
+   "name": "Logo Creator",
+   "url": "https://github.com/Nutlope/logocreator",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Lightweight JavaScript animation library: timelines, easing and SVG morphing for web interfaces with a small footprint.",
+   "id": 387,
+   "name": "Anime.js",
+   "url": "https://animejs.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Tailwind CSS component library with semantic class names, built-in themes and ready UI blocks for fast layouts.",
+   "id": 388,
+   "name": "Daisy UI",
+   "url": "https://daisyui.com/?lang=en",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Free open-source React component library for AI apps, built with Tailwind, Motion and shadcn/ui, installed per component.",
+   "id": 389,
+   "name": "Kokonut UI",
+   "url": "https://kokonutui.com/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "You give it a link to any site, and within seconds the program \"takes apart\" its design into components (colors, fonts, spacing, logo) and outputs it all as ready-made values you can use in your own project.",
+   "id": 390,
+   "name": "dembrandt",
+   "url": "https://github.com/dembrandt/dembrandt",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "This is (not a GitHub repo, but a website) a service for launching a product: you give a link to your site or just a description, and AI makes a nice promo video on its own, which you can then edit further by hand.",
+   "id": 394,
+   "name": "Hera",
+   "url": "https://hera.video/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Offline audio/video transcription via Whisper: no data leaves device; generates subtitles and conversation summaries.",
+   "id": 396,
+   "name": "Vibe",
+   "url": "https://github.com/thewh1teagle/vibe",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_avatar",
+   "desc": "This is a digital human builder: you upload a person's video and voice, and the program clones their appearance and voice and makes them speak any text, all offline, without sending data to the internet.",
+   "id": 403,
+   "name": "Duix Avatar",
+   "url": "https://github.com/duixcom/Duix-Avatar",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_down",
+   "desc": "a desktop app for downloading video and audio from YouTube and thousands of other sites (a wrapper over yt-dlp)",
+   "id": 409,
+   "name": "Youtube DL WPF",
+   "url": "https://github.com/database64128/youtube-dl-wpf",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "a voice cloning studio: speech synthesis, conversion and dubbing in one app",
+   "id": 410,
+   "name": "VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Library of free React and Next.js UI components installed through the shadcn CLI, focused on uncommon interaction patterns.",
+   "id": 433,
+   "name": "Skiper UI",
+   "url": "https://skiper-ui.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "surfing and smart search on YouTube: finding the moments you need in videos via AI",
+   "id": 448,
+   "name": "YTSurf",
+   "url": "https://github.com/Stan-breaks/ytsurf",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "A video editor right in the browser on ffmpeg.wasm: trimming, encoding and video processing without uploading to a server; everything is computed locally on WebAssembly.",
+   "id": 451,
+   "name": "ffmpeg-webCLI",
+   "url": "https://github.com/tejaswigowda/ffmpeg-webCLI",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "A library of 2000+ free hand-drawn illustrations for websites and presentations.",
+   "id": 452,
+   "name": "Kitbitz",
+   "url": "https://kitbitz.art/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Generates HD short videos in one click from a topic or keyword: script, voiceover, subtitles, footage and music; a ready clip for TikTok/Shorts/Reels.",
+   "id": 460,
+   "name": "MoneyPrinterTurbo",
+   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_avatar",
+   "desc": "Lip sync from ByteDance based on Stable Diffusion: syncs lips in a video with any audio track; quality dubbing and talking avatars.",
+   "id": 461,
+   "name": "LatentSync",
+   "url": "https://github.com/bytedance/LatentSync",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "An AI-native creative platform (desktop): a multi-agent pipeline from brief to finished video: script, storyboard, video, voiceover and editing on one canvas by parallel agents.",
+   "id": 467,
+   "name": "MiniMax Design",
+   "url": "https://design.minimax.io/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "All-in-one agentic video generation: director, screenwriter, producer and video generator in one pipeline; it breaks the task down and assembles the clip on its own.",
+   "id": 472,
+   "name": "ViMax",
+   "url": "https://github.com/hkuds/vimax",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Open-source video studio for turning reference videos into editable motion graphics with AI agents, brand assets and MP4 export. Formerly HTML Anything.",
+   "id": 474,
+   "name": "OpenMotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "free": "oss",
+   "checked": "2026-12-21",
+   "aliases": [
+    "https://github.com/nexu-io/html-anything"
+   ],
+   "website": "https://open-design.ai/motion/",
+   "license": "Apache-2.0"
+  },
+  {
+   "cat": "media_video",
+   "desc": "An open-source analog of CapCut: a fast video editor for short videos with similar UX; tracks, effects, export without a watermark.",
+   "id": 476,
+   "name": "Donkey",
+   "url": "https://github.com/DonkeyCut/Donkey",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "An AI tool for automatically cutting video into highlights: finds the best moments of a long video and edits clips for shorts automatically.",
+   "id": 477,
+   "name": "AutoClip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "An open-source AI voice studio: cloning, dictation, speech generation. Whisper + Qwen3-TTS, runs on CUDA and MLX (Mac).",
+   "id": 478,
+   "name": "Voicebox",
+   "url": "https://github.com/jamiepine/voicebox",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "A fast AI video generator for the \"GPU-poor\": Wan 2.1/2.2, LTX-2, Hunyuan Video, Flux and Qwen Image on weak graphics cards with little VRAM.",
+   "id": 482,
+   "name": "Wan2GP",
+   "url": "https://github.com/deepbeepmeep/Wan2GP",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Turns any UI screenshot into clean editable HTML/CSS: fast, accurate, with full control over the result.",
+   "id": 483,
+   "name": "ScreenCoder",
+   "url": "https://github.com/leigest519/ScreenCoder",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "A demo of an AI phone agent from VideoSDK: receiving and making calls with a voice AI; real-time conversations, Twilio-style on an open-source stack.",
+   "id": 485,
+   "name": "AI Telephony Demo",
+   "url": "https://github.com/videosdk-community/ai-telephony-demo",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "An AI video editing agent: you edit video through natural language, the LLM plans the edits and orchestrates tools. Reusable Style Skills for consistent storytelling.",
+   "id": 490,
+   "name": "FireRed OpenStoryline",
+   "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "An omni-modal generative system from MiniMax: understands text+images+video+audio, generates video up to 2K/15 sec with native stereo sound. Comes with 9 skills for prompts and styles.",
+   "id": 495,
+   "name": "MiniMax H3",
+   "url": "https://github.com/MiniMax-AI/MiniMax-H3",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "A collection of premium React micro-interactions: transitions and card components on Motion. Installed via CLI (npx add) as in shadcn.",
+   "id": 499,
+   "name": "Amicro",
+   "url": "https://github.com/Subhan-code/Amicro--Micro-transitions-",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Google's most accurate speech-to-text model: WER 2.6%, 85+ languages, self-corrections (\"on Tuesday, no, on Wednesday\"), filler word removal, up to 3 speakers with timecodes. Live API + Interactions API.",
+   "id": 501,
+   "name": "Gemini 3.5 Transcribe",
+   "url": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "A legendary command-line utility for reading/writing/editing metadata (EXIF, IPTC, XMP) in photo, video and document files. A MUST-HAVE for photo OSINT.",
+   "id": 522,
+   "name": "ExifTool",
+   "url": "https://exiftool.org/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "900+ icons in five styles (outline, duotone, fill, pixelated, glass), free, copied as SVG/JSX, with a browser path editor.",
+   "id": 526,
+   "name": "Rune Icons",
+   "url": "https://github.com/Runeicons/runeicons",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI agent skill (Claude Code, Codex): clones viral videos whole (A-roll, subs, B-roll, effects) tied to words; one command to 100 variants. SVG video compiler, headless Chromium rendering.",
+   "id": 531,
+   "name": "Hypit",
+   "url": "https://github.com/hypit-ai/hypit",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Browser tool to make PDFs \"look scanned\": rotation, paper tone, grain, scanner blur, edge shadow, grayscale. All local, no upload. Multi-page, outputs flattened image-based PDF.",
+   "id": 532,
+   "name": "Make Look Scanned",
+   "url": "https://makelookscanned.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Apple-style liquid glass for React/vanilla JS: SVG background refraction, rim-lighting, chromatic dispersion, spring gestures, droplet merging. Map caching, CSS fallback for non-Chromium.",
+   "id": 533,
+   "name": "QuickLiquid",
+   "url": "https://github.com/amarnath3003/quickLiquid",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "A set of brand/technology icons for dev projects and landing pages (React package).",
+   "id": "it_17898239559314",
+   "name": "Developer Icons",
+   "url": "https://github.com/xandemon/developer-icons",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Generation of a \"top-down view\" (satellite-style) of maps/locations from a description; AI art for OSINT and design.",
+   "id": "it_17898239559315",
+   "name": "Gods Eye View",
+   "url": "https://github.com/bilawalsidhu/gods-eye-view",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "An avatar generator: hundreds of styles, API and local use, HTTP + libraries.",
+   "id": "it_17898239559317",
+   "name": "DiceBear",
+   "url": "https://www.dicebear.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Free open-source CapCut replacement: multi-track video editing, auto-subtitles (whisper locally), TTS, no watermark — Rust, fully offline, Win/macOS/Linux/Android.",
+   "id": "it_17899022226030",
+   "name": "WolfCut (Concat)",
+   "url": "https://github.com/jub0t/WolfCut",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Online real-time translation of calls/speech from Qwen (omni.qwen.ai) — live transcription and translation of a conversation.",
+   "id": "it_17899022226032",
+   "name": "Qwen Live Translate",
+   "url": "https://omni.qwen.ai/live-translate",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Speech generation with Gemini 3.8 Flash TTS in AI Studio: multi-voice narration, style control via prompt.",
+   "id": "it_17902579808785",
+   "name": "Gemini TTS (AI Studio)",
+   "url": "https://aistudio.google.com/generate-speech?model=gemini-3.8-flash-tts",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Free raster graphics editor — a Photoshop analog: layers, masks, filters, scripts, plugins.",
+   "id": "it_17903396165561",
+   "name": "GIMP",
+   "url": "https://www.gimp.org/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Open-source design platform for UI/UX: prototypes, design systems, works in the browser, self-host — a Figma alternative.",
+   "id": "it_17903396165563",
+   "name": "Penpot",
+   "url": "https://penpot.app/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Catalog of company design systems: patterns, tokens, components — references for your own UI.",
+   "id": "it_17905369983521",
+   "name": "Design Systems One",
+   "url": "https://www.designsystems.one/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI skill for auto-editing talking heads: digital human/person → a short dynamic video. The agent cuts, renders and checks its own work via Gemini itself, up to 3 self-improvement iterations.",
+   "id": "it_1790793363840",
+   "name": "SeeCut",
+   "url": "https://github.com/YeJe-cpu/SeeCut",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Open-source document parser from Firecrawl: PDF, DOCX, PPTX, images → markdown/structure via LLM. A replacement for proprietary parsers.",
+   "id": "it_1790793363846",
+   "name": "AnyDoc",
+   "url": "https://github.com/firecrawl/anydoc",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_down",
+   "desc": "Self-hosted video downloader with a clean web UI: yt-dlp under the hood → 1000+ sites, MP4/MP3, bulk download, quality selection. Flask, ~150 lines.",
+   "id": "it_1790793363851",
+   "name": "ReClip",
+   "url": "https://github.com/averygan/reclip",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Animated versions of Lucide icons: 150+ ready-made Lottie/CSS animations for UI, free.",
+   "id": "it_1790793363856",
+   "name": "Lucide Animated",
+   "url": "https://lucide-animated.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "Library of animated icons: 1400+ icons with Lottie/SVG/RIV animations, search by style, drag into Figma.",
+   "id": "it_1790793363857",
+   "name": "Moving Icons",
+   "url": "https://www.movingicons.dev/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "Animated Heroicons by Steve Schoger: CSS/Lottie animations for the classic icons of the Tailwind ecosystem.",
+   "id": "it_1790793363858",
+   "name": "Heroicons Animated",
+   "url": "https://www.heroicons-animated.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_maps",
+   "desc": "Free maps for the web with no limits or API keys: open-source stack, your own hosting or their CDN, MapLibre styles. A Mapbox alternative.",
+   "id": "it_1790793363861",
+   "name": "OpenFreeMap",
+   "url": "https://openfreemap.org/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Resource on “liquid glass” style design (Apple's glassmorphism 2.0): collection of CSS effects, examples, tools for iOS 26 style.",
+   "id": "it_1790793363863",
+   "name": "Liquid Glass Design",
+   "url": "https://liquidglassdesign.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Gallery of real e-commerce sites: hundreds of examples of product cards, checkouts, landing pages with category filters. Reference for store design.",
+   "id": "it_1790793363867",
+   "name": "Ecomm Design",
+   "url": "https://ecomm.design/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Collection of sites with smooth 60fps animations: examples of award-winning motion, scroll and hover effect patterns.",
+   "id": "it_1790793363868",
+   "name": "60fps Design",
+   "url": "https://60fps.design/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_down",
+   "desc": "Terminal TUI video downloader from Pablo Stanley: yt-dlp under the hood → 1800+ sites, resolution choice or MP3, no ads or popups. npm i -g yoinks.",
+   "id": "it_1790941178326",
+   "name": "yoinks",
+   "url": "https://github.com/pablostanley/yoinks",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "Search engine for 400k+ icons from dozens of libraries (Line/Filled/Animated): stroke/color/size customization, SVG export, MCP server, favorites.",
+   "id": "it_1790941178331",
+   "name": "Aria Icons",
+   "url": "https://icons.leularia.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_down",
+   "desc": "Small desktop video downloader (macOS/Windows): YouTube/TikTok/Pinterest, MP3/M4A, trimming, playlists, download queue, yt-dlp auto-update. EN/RU.",
+   "id": "it_1790941178335",
+   "name": "Cliply",
+   "url": "https://github.com/Cliply/Cliply",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Free subtitle editor: synchronization, OCR from hardsubs, translation, 300+ formats. Windows.",
+   "id": "it_1791217649100",
+   "name": "Subtitle Edit",
+   "url": "https://www.nikse.dk/subtitleedit",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Agentic framework that turns code into educational videos: prepares the script, slides and lesson editing from a repository by itself.",
+   "id": "it_1791217649106",
+   "name": "Code2Video",
+   "url": "https://github.com/showlab/Code2Video",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Free video editor and video maker from Microsoft with a web app: edit video, audio and images from scratch or start from templates.",
+   "id": "it_1791895567994",
+   "name": "Clipchamp",
+   "url": "https://app.clipchamp.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Library of AI image prompts and visual references for designers and developers (posters, mockups, gradients, backdrops), grouped into collections that share one art direction.",
+   "id": "it_1791895567995",
+   "name": "OnePromptDesign",
+   "url": "https://onepromptdesign.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Browser gallery of 100 text animations: preview them, pick the ones you like and copy the code straight into a site.",
+   "id": "it_1791895567996",
+   "name": "Kawai Text Animations",
+   "url": "https://kawai-text-animation.pages.dev/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Python: text prompt to narrated hand-drawn whiteboard video. Gemini writes script, draws scenes, FFmpeg animates. HTTP API + React frontend; animates own ink-on-white images, no API key. No license.",
+   "id": "it_1791895567997",
+   "name": "Animator",
+   "url": "https://github.com/ashishjamarkattel/Animator",
+   "free": "free",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Reference library of 424 cinematography techniques in 13 categories (camera, lighting, lenses, editing); each has definition, film grammar, examples, AI shot prompt for Melies.",
+   "id": "it_1791895568007",
+   "name": "Melies Cinematic Bible",
+   "url": "https://melies.co/cinematic-techniques",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Open-source visual website builder: full CSS control, headless CMS (Ghost/Strapi/Notion/Airtable), auto WebP/AVIF, CLI/MCP. Publish to Webstudio Cloud or export/self-host (Pages, Netlify, Vercel).",
+   "id": "it_1791895568047",
+   "name": "Webstudio",
+   "url": "https://webstudio.is/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI faceless YouTube/TikTok generator: topic to script, narration, images, animation, captions. Reusable styles, B-roll, Shorts/long-form, API/MCP. Paid credits, free MCP planning.",
+   "id": "it_1791895568054",
+   "name": "Calliope",
+   "url": "https://www.calliopelabs.co/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI video editor for coding agents: every edit written to real codebase agents read/render, manual multitrack timeline, effects, 4K export. Browser/desktop/terminal; editor open source.",
+   "id": "it_1791895568055",
+   "name": "Diffusion Studio",
+   "url": "https://diffusion.studio/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Creative studio: 13 free Rust apps (image, vector, video, raw, PDF, motion, layout, UI, word, audio, presentations, CAD, sheets). Local, no Electron; CLI/JSON/MCP; 12 to WASM. Permissive; some alpha.",
+   "id": "it_1792239605968",
+   "name": "ArtCraft",
+   "url": "https://getartcraft.com/apps",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI video studio: text/image-to-video, lip sync, voice, music, upscale via OpenRouter/fal/Runware plus multitrack NLE timeline; Rust+Tauri desktop app with MCP server; MIT.",
+   "id": "it_1792598485731",
+   "name": "VideoSOS",
+   "url": "https://github.com/timoncool/videosos",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Open-source AI creator workspace (ex-KrillinAI): video translation and dubbing, image and video generation, TTS, scripts, agent chat, Skills, MCP, local runtime; TypeScript; Apache-2.0.",
+   "id": "it_1792598485735",
+   "name": "OpenCreator",
+   "url": "https://github.com/krillinai/OpenCreator",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Desktop app that turns a text prompt plus clips into product marketing shorts: AI script, TTS voice, batch auto editing, subtitle effects; Electron and TypeScript, Windows/macOS/Linux; AGPL-3.0.",
+   "id": "it_1792598542561",
+   "name": "AI Short Video Factory",
+   "url": "https://github.com/YILS-LIN/short-video-factory",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Local-first open-source AI video editor: multitrack timeline, Remotion render, Agent Skills and MCP so Codex or Claude Code edits and exports real projects; Electron, React; AGPL-3.0.",
+   "id": "it_1792598542562",
+   "name": "OpenChatCut",
+   "url": "https://github.com/0xsline/OpenChatCut",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "On-device speech-to-text subtitles with speaker labels and 1000+ languages, fully offline; plugins for DaVinci Resolve, Premiere, After Effects; Rust and TypeScript desktop app; MIT.",
+   "id": "it_1792598542564",
+   "name": "AutoSubs",
+   "url": "https://github.com/tmoroney/auto-subs",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Open-source local video clipping tool: FunASR/Paraformer speech recognition with timestamps and speaker labels, LLM-assisted clip selection, SRT subtitles, Gradio UI; Python; MIT.",
+   "id": "it_1792598557733",
+   "name": "FunClip",
+   "url": "https://github.com/modelscope/FunClip",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design",
+   "desc": "AI-powered online whiteboard and visual collaboration workspace; Intelligent Canvas, diagrams, wireframes, roadmaps; MCP server for AI agents; web SaaS; 100M+ users.",
+   "id": "it_17926171777643",
+   "name": "Miro",
+   "url": "https://miro.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Agent video-creation CLI: turn raw footage into edit-ready projects from Codex/Claude Code/Cursor - oralcut, transcripts, narration, render/export; npx @gitruck/cli, Node >=20.6, FFmpeg; MIT.",
+   "id": "it_179268501308512",
+   "name": "gtrk CLI",
+   "url": "https://github.com/Gitruck/cli",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Document parsing library: PDF, DOCX, PPTX, XLSX, HTML, EPUB and images to Markdown/JSON with layout, tables and formulas; Python, pip; MIT.",
+   "id": "it_17926864222516",
+   "name": "Docling",
+   "url": "https://github.com/docling-project/docling",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_down",
+   "desc": "Media downloader: paste a public link and get the file; self-hostable API and web UI, no ads or trackers; Node.js; AGPL-3.0.",
+   "id": "it_17926864503175",
+   "name": "cobalt",
+   "url": "https://github.com/imputnet/cobalt",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "OCR toolkit and document AI engine: PDF and image pages to LLM-ready JSON/Markdown, PaddleOCR-VL 0.9B model, tables, formulas, layout models; pip install paddleocr; Python; Apache-2.0.",
+   "id": "it_17927081138351",
+   "name": "PaddleOCR",
+   "url": "https://github.com/PaddlePaddle/PaddleOCR",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "PDF and image documents converted to clean Markdown with a 7B vision-language model: equations, tables, handwriting, reading order, header/footer cleanup; GPU needed; Python; Apache-2.0.",
+   "id": "it_17927081138352",
+   "name": "olmOCR",
+   "url": "https://github.com/allenai/olmocr",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Fast lightweight PDF parser: spatial text with bounding boxes via PDFium, pluggable OCR (bundled Tesseract or HTTP OCR servers), local run; pip install liteparse; Rust core; Apache-2.0.",
+   "id": "it_17927081138353",
+   "name": "LiteParse",
+   "url": "https://github.com/run-llama/liteparse",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Offline speech-to-text desktop app: hotkey dictation into any text field with local Whisper models, recording history, custom vocabularies, cross-platform; Tauri; MIT.",
+   "id": "it_17927082176861",
+   "name": "Handy",
+   "url": "https://github.com/cjpais/Handy",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "MCP server for video and audio editing: trim, merge, crop, resize, overlays, text and video overlays, format conversion, audio operations; works with Claude Desktop and Cursor; Python, MIT.",
+   "id": "it_17928034748892",
+   "name": "Video Edit MCP",
+   "url": "https://github.com/Aditya2755/video-edit-mcp",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "CLI that automatically edits video and audio by cutting silence and dead space; loudness-based first pass, pace via margin options; prebuilt binaries; Nim, Unlicense.",
+   "id": "it_17928035080894",
+   "name": "auto-editor",
+   "url": "https://github.com/WyattBlue/auto-editor",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Speech enhancement framework: real-time noise suppression for full-band 48 kHz audio with deep filtering; deep-filter CLI and LADSPA/PipeWire virtual mic plugin; Rust; MIT OR Apache-2.0.",
+   "id": "it_17928035210981",
+   "name": "DeepFilterNet",
+   "url": "https://github.com/Rikorose/DeepFilterNet",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_maps",
+   "desc": "Interactive world map for the terminal: countries, place names, live aircraft, city weather, radar overlay, earthquakes and day/night bands; Python curses with Unicode Braille; pip or brew.",
+   "id": "it_17929462201871",
+   "name": "Terrascope",
+   "url": "https://github.com/a-shygun/Terrascope",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Archive extractor that unpacks huge zip/rar/7z/tar archives in place, shrinking the archive as files hatch, so only free space for the output is needed; CLI hz with right-click menu; MIT/Apache-2.0.",
+   "id": "it_17929462201872",
+   "name": "HatchZip",
+   "url": "https://github.com/xevrion/hatchzip",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Browser ASCII art generator: converts images and videos into ASCII, braille, halftone dots, dither or brick mosaics; runs client-side, free account to export without watermark.",
+   "id": "it_17929462201875",
+   "name": "Devault ASCII",
+   "url": "https://devault-ascii.pages.dev/ascii-generator/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Baidu open vision-language OCR model for one-shot long-horizon parsing of long documents, images and PDFs, multilingual; weights on Hugging Face and GitHub; MIT.",
+   "id": "it_179313299559616",
+   "name": "Unlimited-OCR",
+   "url": "https://huggingface.co/baidu/Unlimited-OCR",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Convert PDF to markdown and JSON quickly with high accuracy: layout-aware parsing of text, tables, equations and images, OCR support; Python; Apache-2.0.",
+   "id": "it_179313299559617",
+   "name": "Marker",
+   "url": "https://github.com/datalab-to/marker",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Hugging Face library for state-of-the-art diffusion models: image, video and audio generation in PyTorch with pipelines, schedulers and training tools for thousands of checkpoints; Apache-2.0.",
+   "id": "it_179313299559620",
+   "name": "Diffusers",
+   "url": "https://github.com/huggingface/diffusers",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Open-source video production model: text-to-video generation up to 1080p with training and inference pipeline, model weights and datasets; Python; Apache-2.0.",
+   "id": "it_179313299559621",
+   "name": "Open-Sora",
+   "url": "https://github.com/hpcaitech/Open-Sora",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Open large-scale video generative models: text-to-video and image-to-video in 14B and 1.3B sizes, 480p and 720p, multilingual text rendering, ComfyUI support; Apache-2.0.",
+   "id": "it_179313299559622",
+   "name": "Wan2.1",
+   "url": "https://github.com/Wan-Video/Wan2.1",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Text and image to video generation: CogVideoX and CogVideo models with diffusers support, fine-tuning tools and SAT transformer implementation; Python; Apache-2.0.",
+   "id": "it_179313299559623",
+   "name": "CogVideo",
+   "url": "https://github.com/zai-org/CogVideo",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Lightricks real-time DiT video generation: text-to-video and image-to-video faster than playback, up to 1080p, Python pipelines and ComfyUI nodes; Apache-2.0.",
+   "id": "it_179313299559624",
+   "name": "LTX-Video",
+   "url": "https://github.com/Lightricks/LTX-Video",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Animate personalized text-to-image diffusion models without training: motion module plugs into Stable Diffusion checkpoints for animated generation; Apache-2.0.",
+   "id": "it_179313299559626",
+   "name": "AnimateDiff",
+   "url": "https://github.com/guoyww/AnimateDiff",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Free production-ready website templates built with Modulify: preview any design and clone it into your dashboard to start a project in minutes; saas, travel, portfolio and more.",
+   "id": "it_179313299559641",
+   "name": "Modulify Templates",
+   "url": "https://modulify.ai/templates",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Premium physics-based interactive web sections: cursor-responsive hero, portfolio and product showcase layouts with copy-paste prompts for AI builders; free and paid.",
+   "id": "it_179313299559642",
+   "name": "MotionIn Design",
+   "url": "https://motionin.design",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Daily-curated gallery of website designs and landing pages from Webflow, Framer, WordPress, Wix and Squarespace, with upvotes and designer profiles; free.",
+   "id": "it_179313299559643",
+   "name": "Landdding",
+   "url": "https://landdding.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Curated UI design inspiration from X and Pinterest: landing pages, interfaces, motion, branding, typography and product design; free.",
+   "id": "it_179313299559644",
+   "name": "The Internet Designs",
+   "url": "https://theinternetdesigns.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Turn screenshots and screen recordings into polished portfolio showreels: 245+ motion styles, drag-and-drop editor, cloud render in 16:9, 9:16 and square; freemium.",
+   "id": "it_179313299559645",
+   "name": "Reelfolio",
+   "url": "https://reelfolio.io",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Design inspiration gallery: websites, app screenshots, OG images, app icons, branding and motion, plus jobs and tools sections; free.",
+   "id": "it_179313299559646",
+   "name": "Recent.design",
+   "url": "https://recent.design",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Open standard letting agents generate rich user interfaces: agent sends declarative JSON describing UI intent, client renders with native Flutter, Angular or Lit components; Apache-2.0.",
+   "id": "it_179313299559656",
+   "name": "A2UI",
+   "url": "https://github.com/a2ui-project/a2ui",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design",
+   "desc": "Open-source virtual whiteboard with hand-drawn style diagrams; self-host, embeds, real-time collab; JSON scene format",
+   "id": "it_17932123208232",
+   "name": "Excalidraw",
+   "url": "https://excalidraw.com/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design",
+   "desc": "Open-source infinite canvas SDK and whiteboard in TypeScript; build custom collaborative diagram apps; self-host",
+   "id": "it_17932123208233",
+   "name": "tldraw",
+   "url": "https://tldraw.com/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design",
+   "desc": "Free online and desktop diagramming tool: flowcharts, network and architecture diagrams; XML/drawio format, many integrations",
+   "id": "it_17932123208234",
+   "name": "draw.io (diagrams.net)",
+   "url": "https://www.drawio.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "AI art platform: generate images (Phoenix model), canvas editor, video and upscaler; free daily token tier; web app.",
+   "id": "it_1793376156675001",
+   "name": "Leonardo AI",
+   "url": "https://www.leonardo.ai/",
+   "free": "freemium"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Microsoft's free AI image generator in Bing: DALL-E-based text-to-image, boosts via Microsoft account.",
+   "id": "it_1793376156675002",
+   "name": "Bing Image Creator",
+   "url": "https://www.bing.com/create",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "AI design tool in-browser: logos, t-shirts and social media graphics with AI editing and free tier.",
+   "id": "it_1793376156675003",
+   "name": "Playground AI",
+   "url": "https://playground.com/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "AI image generator specializing in legible text inside images; free tier and paid styles panel.",
+   "id": "it_1793376156675004",
+   "name": "Ideogram",
+   "url": "https://ideogram.ai/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Design suite with AI features: Magic Design generation, background remover, AI image and text tools; free tier.",
+   "id": "it_1793376156675005",
+   "name": "Canva AI",
+   "url": "https://www.canva.com/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "AI design generator for designers: vector and raster images, brand styles, mockups; free plan with daily credits.",
+   "id": "it_1793376156675006",
+   "name": "Recraft AI",
+   "url": "https://www.recraft.ai/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "AI image and video generator in the browser, free to start, model choice and negative prompts; paid tiers for higher limits.",
+   "id": "it_1793376156675007",
+   "name": "Mage.Space",
+   "url": "https://mage.space/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "AI art generator app (Wombo): style-prompted images on web, iOS and Android; free to use with premium options.",
+   "id": "it_1793376156675008",
+   "name": "Dream by Wombo",
+   "url": "https://dream.ai/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Online photo editor (Pixlr, Populate Media) with AI generation, AI background removal, filters; free tier in browser.",
+   "id": "it_1793376156675009",
+   "name": "Pixlr AI",
+   "url": "https://pixlr.com/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Adobe's AI creative studio: images, video, vectors, text effects, trained on licensed content; free generative credits monthly.",
+   "id": "it_1793376156675010",
+   "name": "Adobe Firefly",
+   "url": "https://firefly.adobe.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Meta AI assistant with free image generation from text prompts, animations and editing; web and inside Meta apps.",
+   "id": "it_1793376156675011",
+   "name": "Meta AI Image Generator",
+   "url": "https://www.meta.ai/"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Google Gemini's image generation (Nano Banana family): prompt-based editing and upscaling; free Google account tier.",
+   "id": "it_1793376156675012",
+   "name": "Google Gemini Image Generation",
+   "url": "https://gemini.google.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Microsoft Designer: AI posters, social posts and images with DALL-E output, editing and templates; free web app.",
+   "id": "it_1793376156675013",
+   "name": "Microsoft Designer",
+   "url": "https://designer.microsoft.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "ChatGPT's built-in image generation: create and edit images prompts-side in the chat; free tier with daily limits.",
+   "id": "it_1793376156675014",
+   "name": "ChatGPT Images",
+   "url": "https://chatgpt.com/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Free no-signup text-to-image generator (Perchance community page): unlimited generations, many styles.",
+   "id": "it_1793376156675016",
+   "name": "Perchance AI Art Generator",
+   "url": "https://perchance.org/ai-text-to-image-generator",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Web portal around Stable Diffusion: free text-to-image and image-to-image demos, model gallery and prompt tools.",
+   "id": "it_1793376156675018",
+   "name": "Stable Diffusion Online",
+   "url": "https://stablediffusionweb.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Free unlimited AI image generator on FLUX engine, no signup; web app with ads-supported limits.",
+   "id": "it_1793376156675019",
+   "name": "Raphael AI",
+   "url": "https://raphael.app/",
+   "free": "free",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "DeepAI web tools: AI image generator, editor and APIs; free with account limits, pay-per-use API.",
+   "id": "it_1793376156675020",
+   "name": "DeepAI",
+   "url": "https://deepai.org/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "AI art platform: image and video generation, model marketplace, character training; daily free credits.",
+   "id": "it_1793376156675021",
+   "name": "OpenArt",
+   "url": "https://openart.ai/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Freepik's AI tools: image and video generation plus stock/design integration; free tier with limits, paid plans.",
+   "id": "it_1793376156675022",
+   "name": "Freepik AI Art Generator",
+   "url": "https://www.freepik.com/ai",
+   "free": "freemium"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Image generator with 3D-to-image and consistent character workflow; free credits daily, upscaler and editing.",
+   "id": "it_1793376156675023",
+   "name": "CGDream",
+   "url": "https://www.cgdream.ai/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "AI image and video studio with real-time generation canvas, upscaler and custom models; free daily tier.",
+   "id": "it_1793376156675024",
+   "name": "Krea AI",
+   "url": "https://www.krea.ai/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "AI art generator community app (SD/FLUX/DALL-E models): styles, prints, daily free credits.",
+   "id": "it_1793376156675026",
+   "name": "NightCafe Studio",
+   "url": "https://creator.nightcafe.studio/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Translates videos between languages by generating subtitles and dubbed audio via speech-to-text and text-to-speech, then re-encodes the video.",
+   "id": "it_1793456580767",
+   "name": "pyvideotrans",
+   "url": "https://github.com/jianchang512/pyvideotrans",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Modular node-graph GUI and backend for running diffusion models locally to generate images, video, 3D, and audio, with optimized local inference.",
+   "id": "it_1793456580768",
+   "name": "ComfyUI",
+   "url": "https://github.com/comfyanonymous/ComfyUI",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Open-source computer vision and image processing library with C++ core, deep learning modules, and bindings.",
+   "id": "it_1793456580769",
+   "name": "OpenCV",
+   "url": "https://github.com/opencv/opencv",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Reference gallery of 79000+ game UI screenshots and videos for UI and UX designers",
+   "id": "it_1793401277210006",
+   "name": "Game UI Database",
+   "url": "https://www.gameuidatabase.com/index.php",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Metadata extraction, editing and removal tool for images, video, audio and documents",
+   "id": "it_1793401277210019",
+   "name": "Exif",
+   "url": "https://github.com/AryanVBW/Exif",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Real time 2D and 3D design and animation engine with editor, CLI and open source runtimes",
+   "id": "it_1793401277210022",
+   "name": "Rive",
+   "url": "https://rive.app/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Animation library for React, Vue and JavaScript, formerly Framer Motion",
+   "id": "it_1793401277210023",
+   "name": "Motion",
+   "url": "https://motion.dev/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "GSAP UI animation plugins for web interfaces including Flip, Draggable and SplitText",
+   "id": "it_1793401277210024",
+   "name": "GSAP UI",
+   "url": "https://gsap.com/ui/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Motion design tool for creating and editing Lottie animations for apps and websites",
+   "id": "it_1793401277210025",
+   "name": "LottieLab",
+   "url": "https://www.lottielab.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Platform to create, manage and ship Lottie animations across websites and apps",
+   "id": "it_1793401277210026",
+   "name": "LottieFiles",
+   "url": "https://lottiefiles.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Web based collaborative motion design tool with AI generated animations",
+   "id": "it_1793401277210027",
+   "name": "Jitter",
+   "url": "https://jitter.video/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI research lab and platform for video, image and audio generative models with developer API",
+   "id": "it_1793401277210029",
+   "name": "Hedra",
+   "url": "https://www.hedra.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI platform with language, video and speech foundation models including the Hailuo video model",
+   "id": "it_1793401277210030",
+   "name": "MiniMax",
+   "url": "https://www.minimax.io/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI video generator from MiniMax: create short videos and images from text prompts or photos with camera control.",
+   "id": "it_1793401277210031",
+   "name": "Hailuo AI",
+   "url": "https://hailuoai.video/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "AI design tool for creating graphics, posters and other visual content",
+   "id": "it_1793401277210032",
+   "name": "Lovart",
+   "url": "https://www.lovart.ai/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Library of mobile and web app screenshots for UI/UX design research and inspiration.",
+   "id": "it_1793401277210052",
+   "name": "Mobbin",
+   "url": "https://mobbin.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Open-source Mac app to record screen and face, cut pauses, and export in 4K for YouTube or Shorts.",
+   "id": "it_1793401277210075",
+   "name": "BlitzRecorder",
+   "url": "https://blitzrecorder.com/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "AI-powered website and app builder that turns Figma designs into code.",
+   "id": "it_1793732750643501124",
+   "name": "Figma Make",
+   "url": "https://www.figma.com/make/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "AI web app builder by Vercel that generates React code from prompts.",
+   "id": "it_1793732750645145023",
+   "name": "v0",
+   "url": "https://v0.dev",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "No-code AI platform that turns prompts into working web apps and websites.",
+   "id": "it_1793732750645458640",
+   "name": "Base44",
+   "url": "https://base44.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "No-code AI app builder for creating web applications without writing code.",
+   "id": "it_1793732750645596038",
+   "name": "Bubble",
+   "url": "https://bubble.io",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "AI website builder for designing and publishing sites visually.",
+   "id": "it_1793732750645740118",
+   "name": "Framer",
+   "url": "https://www.framer.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Visual website builder with AI features for professional sites.",
+   "id": "it_1793732750645894286",
+   "name": "Webflow",
+   "url": "https://webflow.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Visual Copilot AI tool for converting designs to production code.",
+   "id": "it_1793732750646034349",
+   "name": "Builder.io",
+   "url": "https://www.builder.io",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Open-source desktop app that turns long videos into captioned short clips using your own AI key",
+   "id": "it_1793733721347",
+   "name": "BridgeClip",
+   "url": "https://github.com/bridge-mind/bridgeclip",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Design references from real websites: colors, typography, spacing, components and rules your AI agent can follow. Built for Claude Code, Codex and Cursor.",
+   "id": "it_1793971941869",
+   "name": "GradientDeck UI",
+   "url": "https://ui.gradientdeck.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "AI website builder and 3D studio: describe your business in plain English and get a responsive website with live preview, contact form, custom domain and HTML export in about 60 seconds.",
+   "id": "it_1793971941872",
+   "name": "Waspes",
+   "url": "https://waspes.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "pixelfx: 244 pixel art effects and animations as code, with sprite-sheet export and a Claude Code skill to create new effects. MIT.",
+   "id": "it_1793733331825079771",
+   "name": "pixelfx",
+   "url": "https://github.com/patch-gg/pixelfx",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "File parser for LLM ingestion that converts PDFs, DOCX, and PPTX into structured text without losing content.",
+   "id": "it_1793733331825079803",
+   "name": "MegaParse",
+   "url": "https://github.com/The-Vibe-Company/megaparse",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "LlamaIndex's AI document parser for complex PDFs, tables, charts, and handwriting into structured data.",
+   "id": "it_1793733331825079804",
+   "name": "LlamaParse",
+   "url": "https://www.llamaindex.ai/llamaparse",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Document intelligence library for LLMs: structured extraction from PDFs and scans using Pydantic models and multiple LLM backends.",
+   "id": "it_1793733331825079805",
+   "name": "ExtractThinker",
+   "url": "https://github.com/enoch3712/ExtractThinker",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_maps",
+   "desc": "Google APIs and SDKs for maps, routing, places, geocoding, and geospatial analytics.",
+   "id": "it_1793733331825079832",
+   "name": "Google Maps Platform",
+   "url": "https://mapsplatform.google.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Adobe Express design tool with templates for graphics, social posts, photos, and short videos; free tier.",
+   "id": "it_1793733331825079836",
+   "name": "Adobe Express",
+   "url": "https://www.adobe.com/express/",
+   "free": "freemium"
+  },
+  {
+   "cat": "media_video",
+   "desc": "AI video and podcast editor: edit audio and video by editing the transcript, with studio sound, filler removal and captions.",
+   "id": "it_1794671930221496598",
+   "name": "Descript",
+   "url": "https://descript.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Developer platform and API for the FLUX image generation and editing models.",
+   "id": "it_1794671930221496634",
+   "name": "Black Forest Labs",
+   "url": "https://bfl.ai",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Stability AI's API for Stable Image and Stable Audio generation, editing and upscaling.",
+   "id": "it_1794671930221496635",
+   "name": "Stability AI Platform",
+   "url": "https://platform.stability.ai",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Serverless inference platform with APIs for image, video and audio generative models.",
+   "id": "it_1794671930221496636",
+   "name": "fal.ai",
+   "url": "https://fal.ai",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Tencent's open-source video generation model and inference code for text-to-video and image-to-video.",
+   "id": "it_1794671930221496655",
+   "name": "HunyuanVideo",
+   "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Kuaishou's generative video and image platform with text-to-video, image-to-video and editing tools.",
+   "id": "it_1794671930221496656",
+   "name": "Kling AI",
+   "url": "https://kling.ai",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Generative video and 3D platform: Dream Machine video models plus capture and rendering tools.",
+   "id": "it_1794671930221496657",
+   "name": "Luma AI",
+   "url": "https://lumalabs.ai",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Generative video platform with text-to-video, image-to-video, editing and VFX model APIs.",
+   "id": "it_1794671930221496658",
+   "name": "Runway",
+   "url": "https://runway.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Speech-to-text and audio intelligence API: transcription, diarization, summarization and streaming.",
+   "id": "it_1794671930221496659",
+   "name": "AssemblyAI",
+   "url": "https://www.assemblyai.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Free open-source audio editor and recorder for multitrack editing, cleanup and format conversion.",
+   "id": "it_1794671930221496660",
+   "name": "Audacity",
+   "url": "https://www.audacityteam.org",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Real-time voice AI platform with low-latency text-to-speech and speech-to-text APIs for voice agents.",
+   "id": "it_1794671930221496661",
+   "name": "Cartesia",
+   "url": "https://cartesia.ai",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Speech-to-text, text-to-speech and voice agent APIs with streaming and multilingual models.",
+   "id": "it_1794671930221496662",
+   "name": "Deepgram",
+   "url": "https://deepgram.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Voice AI platform: text-to-speech, voice cloning, dubbing and conversational agents via API.",
+   "id": "it_1794671930221496663",
+   "name": "ElevenLabs",
+   "url": "https://elevenlabs.io",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Speech-to-text APIs for real-time and batch transcription with broad language and accent coverage.",
+   "id": "it_1794671930221496664",
+   "name": "Speechmatics",
+   "url": "https://www.speechmatics.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "OpenAI's open-source speech recognition model and CLI for transcribing and translating audio.",
+   "id": "it_1794671930221496665",
+   "name": "Whisper",
+   "url": "https://github.com/openai/whisper",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Reimplementation of Whisper on CTranslate2 for much faster transcription with lower memory use.",
+   "id": "it_1794671930221496666",
+   "name": "faster-whisper",
+   "url": "https://github.com/SYSTRAN/faster-whisper",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Professional video editing, color grading, VFX and audio post-production suite with a free edition.",
+   "id": "it_1794671930221496855",
+   "name": "DaVinci Resolve",
+   "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Command-line toolkit to record, convert, stream and filter audio and video in any format.",
+   "id": "it_1794671930221496856",
+   "name": "FFmpeg",
+   "url": "https://ffmpeg.org",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Open-source video transcoder with presets for converting media to modern codecs.",
+   "id": "it_1794671930221496857",
+   "name": "HandBrake",
+   "url": "https://handbrake.fr",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Open-source software for live streaming and screen recording with scenes and filters.",
+   "id": "it_1794671930221496858",
+   "name": "OBS Studio",
+   "url": "https://obsproject.com",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Meta's self-supervised vision backbone providing general-purpose image features for detection and segmentation.",
+   "id": "it_1794671930221496859",
+   "name": "DINOv2",
+   "url": "https://github.com/facebookresearch/dinov2",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Microsoft vision-language model for captioning, detection, OCR and region grounding.",
+   "id": "it_1794671930221496860",
+   "name": "Florence-2",
+   "url": "https://huggingface.co/microsoft/Florence-2-large",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Open-source OCR engine with training tools and bindings for many languages.",
+   "id": "it_1794671930221496861",
+   "name": "Tesseract OCR",
+   "url": "https://github.com/tesseract-ocr/tesseract",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Browser-based image editor supporting PSD, XD, Sketch and Figma files without installation.",
+   "id": "it_1794671930221496862",
+   "name": "Photopea",
+   "url": "https://www.photopea.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Library of open-source fonts with a CSS API and downloadable font families.",
+   "id": "it_1794671930221496865",
+   "name": "Google Fonts",
+   "url": "https://fonts.google.com",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Self-hostable open-source fonts packaged as npm and CDN imports.",
+   "id": "it_1794671930221496866",
+   "name": "Fontsource",
+   "url": "https://fontsource.org",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_maps",
+   "desc": "Lightweight open-source JavaScript library for interactive maps.",
+   "id": "it_1794671930221496867",
+   "name": "Leaflet",
+   "url": "https://leafletjs.com",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_maps",
+   "desc": "Mapping platform with vector tiles, geocoding, directions and static map APIs.",
+   "id": "it_1794671930221496868",
+   "name": "Mapbox",
+   "url": "https://www.mapbox.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_maps",
+   "desc": "Open-source fork of Mapbox GL for rendering vector maps in web and mobile apps.",
+   "id": "it_1794671930221496869",
+   "name": "MapLibre",
+   "url": "https://maplibre.org",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Collaborative design and prototyping platform with a REST API and dev mode handoff.",
+   "id": "it_1794671930221496870",
+   "name": "Figma",
+   "url": "https://www.figma.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Open-source digital painting application for illustrators, with brush engines and 2D animation support.",
+   "id": "it_1794671930221496885",
+   "name": "Krita",
+   "url": "https://krita.org",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "OpenAI's text-to-video product for generating and remixing short videos from prompts and images.",
+   "id": "it_1794671930221496886",
+   "name": "Sora",
+   "url": "https://sora.chatgpt.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Online image optimiser that shrinks AVIF, JPEG XL, WebP, PNG and JPEG files with smart lossy compression.",
+   "id": "it_1794698792932225478",
+   "name": "TinyPNG",
+   "url": "https://tinypng.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Browser-based image optimiser: compress and compare codecs, resize and export without uploading files.",
+   "id": "it_1794698792932225479",
+   "name": "Squoosh",
+   "url": "https://squoosh.app",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Online image compressor for JPEG, PNG, SVG and GIF with before and after comparison.",
+   "id": "it_1794698792932225480",
+   "name": "Compressor.io",
+   "url": "https://compressor.io",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Free desktop encoder and converter for video, audio and images built on FFmpeg with professional codecs.",
+   "id": "it_1794698792932225481",
+   "name": "Shutter Encoder",
+   "url": "https://www.shutterencoder.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "HTTP API for image optimisation on web servers, compressing uploads on the fly.",
+   "id": "it_1794698792932225482",
+   "name": "ImageOptim",
+   "url": "https://imageoptim.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Image optimisation service and API for JPG, PNG, WebP, GIF, SVG, AVIF, HEIC and PDF with lossy and lossless modes.",
+   "id": "it_1794698792932225483",
+   "name": "Kraken.io",
+   "url": "https://kraken.io",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "SVG optimiser for Node.js and the CLI that strips editor metadata and reduces path data size.",
+   "id": "it_1794698792932225484",
+   "name": "SVGO",
+   "url": "https://github.com/svg/svgo",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Lossy PNG compressor for the command line: shrinks PNG files by 50-70% while keeping full alpha transparency.",
+   "id": "it_1794698792932225485",
+   "name": "pngquant",
+   "url": "https://pngquant.org",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Command-line tool to create, edit, optimise and inspect GIF animations, including frame-level operations.",
+   "id": "it_1794698792932225487",
+   "name": "gifsicle",
+   "url": "https://github.com/kohler/gifsicle",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Font subscription included with Creative Cloud: thousands of families licensed for web and desktop use.",
+   "id": "it_1794698831724161723",
+   "name": "Adobe Fonts",
+   "url": "https://fonts.adobe.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Curated library of high quality, legitimately free fonts with a webfont generator and licence filters.",
+   "id": "it_1794698831724161724",
+   "name": "Fontsquirrel",
+   "url": "https://www.fontsquirrel.com"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Large archive of free downloadable fonts browsable by style, author and popularity.",
+   "id": "it_1794698831724161725",
+   "name": "DaFont",
+   "url": "https://www.dafont.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Font marketplace with a huge catalogue of commercial typefaces, webfonts and visual search tools.",
+   "id": "it_1794698831724161726",
+   "name": "MyFonts",
+   "url": "https://www.myfonts.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Library of free and open licensed fonts to download and use in web and print projects.",
+   "id": "it_1794698831724161727",
+   "name": "Font Library",
+   "url": "https://fontlibrary.org",
+   "free": "free",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Typography resource showing fonts in real use, pairing recommendations and alternatives to popular typefaces.",
+   "id": "it_1794698831724161728",
+   "name": "Typewolf",
+   "url": "https://www.typewolf.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Free font download site with a curated library collected since 2001 and licence filters.",
+   "id": "it_1794698831724161729",
+   "name": "1001Fonts",
+   "url": "https://www.1001fonts.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Free web font library with ready CDN links: browse fonts, copy the CSS and use them straight in a page.",
+   "id": "it_1794698831724161730",
+   "name": "CDNFonts",
+   "url": "https://fonts.cdnfonts.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Fonts and typography resource; text effects and font generator.",
+   "id": "it_1794698831724161731",
+   "name": "FontMeme",
+   "url": "https://fontmeme.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Free font archive with 170,000+ typefaces, licence filters, previews and direct downloads for designers.",
+   "id": "it_1794698831724161732",
+   "name": "FontSpace",
+   "url": "https://www.fontspace.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_fonts",
+   "desc": "Free font collection with open-source alternatives to popular commercial typefaces and research articles about them.",
+   "id": "it_1794698831724161733",
+   "name": "FontsArena",
+   "url": "https://fontsarena.com",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Vector design tool for macOS for UI design, prototyping and developer handoff with a plugin ecosystem.",
+   "id": "it_1794698831724161790",
+   "name": "Sketch",
+   "url": "https://www.sketch.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Free open-source vector graphics editor for SVG: illustration, logos, diagrams and print-ready artwork.",
+   "id": "it_1794698831724161791",
+   "name": "Inkscape",
+   "url": "https://inkscape.org",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "AI UI design tool that turns text prompts or sketches into wireframes and prototypes for apps and sites.",
+   "id": "it_1794698831724161792",
+   "name": "Uizard",
+   "url": "https://uizard.io",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_avatar",
+   "desc": "AI video platform that creates presenter videos from a script using your own avatar and cloned voice.",
+   "id": "it_1794698839498295354",
+   "name": "HeyGen",
+   "url": "https://www.heygen.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_avatar",
+   "desc": "AI video generation with talking avatars: turn text or audio into presenter videos in many languages.",
+   "id": "it_1794698839498295355",
+   "name": "D-ID",
+   "url": "https://www.d-id.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_avatar",
+   "desc": "AI video generator with realistic actors and avatars: turn a script into a presenter video in dozens of languages.",
+   "id": "it_1794698839498295356",
+   "name": "Colossyan",
+   "url": "https://www.colossyan.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_avatar",
+   "desc": "Turns text, scripts or blog posts into videos with 2000+ AI voices in 80+ languages, no camera or editing needed.",
+   "id": "it_1794698839498295357",
+   "name": "Fliki",
+   "url": "https://fliki.ai",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Online image resizer: crop and scale photos for social networks and websites directly in the browser.",
+   "id": "it_1794698839498295370",
+   "name": "ResizeImage",
+   "url": "https://resize-image.net",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Browser vector editor with an AI logo maker, background remover and SVG export.",
+   "id": "it_1794698839498295383",
+   "name": "Vectr",
+   "url": "https://vectr.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_avatar",
+   "desc": "AI video platform for business that turns text into presenter videos with branded avatars in many languages.",
+   "id": "it_1794698839498295419",
+   "name": "Synthesia",
+   "url": "https://www.synthesia.io",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_avatar",
+   "desc": "AI video editor and captioning app that generates subtitles, edits by transcript and adds motion graphics.",
+   "id": "it_1794698839498295420",
+   "name": "Captions",
+   "url": "https://www.captions.ai",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Online file converter for 300+ formats covering documents, images, audio, video, archives and ebooks.",
+   "id": "it_1794698839498295422",
+   "name": "Convertio",
+   "url": "https://convertio.co",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_down",
+   "desc": "Command-line audio/video downloader; feature-rich, GitHub repo.",
+   "id": "it_1794698839498295428",
+   "name": "yt-dlp",
+   "url": "https://github.com/yt-dlp/yt-dlp",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Free stock photos and videos under a permissive licence, with search and collections.",
+   "id": "it_1794698839498295430",
+   "name": "Pexels",
+   "url": "https://www.pexels.com"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Free high-resolution stock photography contributed by a large community of photographers.",
+   "id": "it_1794698839498295431",
+   "name": "Unsplash",
+   "url": "https://unsplash.com"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Free stock photos, illustrations, vectors and video clips with a permissive licence, plus a public API for developers.",
+   "id": "it_1794698839498295432",
+   "name": "Pixabay",
+   "url": "https://pixabay.com"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Search engine for openly licensed images and audio from many sources, with licence filters.",
+   "id": "it_1794698839498295433",
+   "name": "Openverse",
+   "url": "https://openverse.org"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "Consistent open-source icon set with 1600+ clean SVG icons, available for React, Vue, Svelte and as web fonts.",
+   "id": "it_1794698839498295437",
+   "name": "Lucide",
+   "url": "https://lucide.dev",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "Minimal open-source icon set with 24x24 grid SVG icons, simple to style and embed.",
+   "id": "it_1794698839498295438",
+   "name": "Feather Icons",
+   "url": "https://feathericons.com",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "Official Bootstrap icon library: free, high quality SVG icons that work with any framework, with an npm package.",
+   "id": "it_1794698839498295439",
+   "name": "Bootstrap Icons",
+   "url": "https://icons.getbootstrap.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_icons",
+   "desc": "The internet's icon library: thousands of icons and styles, with a free tier, kits and frameworks support.",
+   "id": "it_1794698839498295440",
+   "name": "Font Awesome",
+   "url": "https://fontawesome.com",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Gallery of animated UI components, each with a copyable prompt for AI coding agents; web.",
+   "id": "it_1794751336854344422",
+   "name": "DesignBookmark Motion",
+   "url": "https://designbookmark.com/motion",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Paste your website and get a brand kit AI understands: colors, fonts, logo and voice as DESIGN.md, BRAND.md, SKILL.md for Claude, ChatGPT, Cursor; free, no sign up.",
+   "id": "it_17948509002771",
+   "name": "Baked AI Brand Kit",
+   "url": "https://baked.design/ai-brand-kit/",
+   "free": "free",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Format specification from Google Labs for describing a visual identity to coding agents, giving them a persistent structured understanding of a design system.",
+   "id": "it_17951225762522",
+   "name": "DESIGN.md",
+   "url": "https://github.com/google-labs-code/design.md",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Meta's open-source design system, fully customizable and built agent-ready: components and tokens an AI agent can understand and apply consistently.",
+   "id": "it_17951225762523",
+   "name": "Astryx",
+   "url": "https://github.com/meta/astryx",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "MCP server that puts v0-style UI generation inside Cursor, Claude Code or Windsurf: search 10000+ React/Tailwind components, generate UI and publish your own.",
+   "id": "it_17951225762525",
+   "name": "Magic MCP",
+   "url": "https://github.com/21st-dev/magic-mcp",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "MCP server that feeds Figma layout information to AI coding agents such as Cursor, so generated UI matches the real design instead of guessing.",
+   "id": "it_17951225762526",
+   "name": "Figma Context MCP",
+   "url": "https://github.com/GLips/Figma-Context-MCP",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Adobe's open-source tool for generating accessible color palettes from a target contrast ratio; web app plus JS API for designers and design systems.",
+   "id": "it_17951225762527",
+   "name": "Adobe Leonardo",
+   "url": "https://github.com/adobe/leonardo",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "One-line background removal for images: Python CLI, library and HTTP server with many pretrained models; runs locally, no cloud and no green screen.",
+   "id": "it_17951225762528",
+   "name": "rembg",
+   "url": "https://github.com/danielgatis/rembg",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Swiss army knife of lossless video and audio editing: cut and trim without re-encoding, fast segment export on top of ffmpeg; Windows, macOS, Linux.",
+   "id": "it_179512257625210",
+   "name": "LosslessCut",
+   "url": "https://github.com/mifi/lossless-cut",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Make videos programmatically with React: write components as frames and render MP4 files; used for captions, data videos and automated motion graphics.",
+   "id": "it_179512257625211",
+   "name": "Remotion",
+   "url": "https://github.com/remotion-dev/remotion",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "State-of-the-art open-source text-to-speech from Resemble AI: voice cloning and synthesis that runs fully locally without a cloud API.",
+   "id": "it_179512257625212",
+   "name": "Chatterbox",
+   "url": "https://github.com/resemble-ai/chatterbox",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Music source separation from Meta: splits a track into vocals, drums, bass and other stems using hybrid spectrogram and waveform models.",
+   "id": "it_179512257625213",
+   "name": "Demucs",
+   "url": "https://github.com/facebookresearch/demucs",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Practical image and video super-resolution: upscales blurry footage to sharp high resolution with pretrained GAN models, including a video pipeline.",
+   "id": "it_179512257625214",
+   "name": "Real-ESRGAN",
+   "url": "https://github.com/xinntao/Real-ESRGAN",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Open-source CapCut alternative: a browser-based video editor with timeline, effects and local-first storage, no subscription.",
+   "id": "it_179512257625215",
+   "name": "OpenCut",
+   "url": "https://github.com/OpenCut-app/OpenCut",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Free open-source AI video editor from HeyGen: describe a video and get a real editable project you can change down to the frame.",
+   "id": "it_179512257625216",
+   "name": "HyperFrames",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Self-hosted AI clipping for long videos and live streams: finds the best moments and cuts shorts automatically, bring your own AI key.",
+   "id": "it_179512257625218",
+   "name": "PeakCut",
+   "url": "https://github.com/haziqahmedqasmi/PeakCut",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "AI image generation service known for strong artistic quality: prompt-based creation, style references and an editor, via web and Discord.",
+   "id": "it_179512274119319",
+   "name": "Midjourney",
+   "url": "https://www.midjourney.com/"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI video creation and editing platform: turn scripts or prompts into narrated videos with stock footage, avatars and templates.",
+   "id": "it_179512274119320",
+   "name": "InVideo",
+   "url": "https://invideo.io/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Free Claude skill from MotionSites that makes the agent build award-level, cinematic landing pages with motion instead of generic AI layouts.",
+   "id": "it_17951285681726",
+   "name": "MotionSites Claude Skill",
+   "url": "https://github.com/Motionsites-AI/claude-skill",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "AWS OCR service that extracts text, forms and tables from scanned documents and PDFs, with queries and signature detection.",
+   "id": "it_179518281496116",
+   "name": "Amazon Textract",
+   "url": "https://aws.amazon.com/textract/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Content detection and extraction toolkit: pulls text and metadata out of 1000+ file formats such as PDF, Office, images and archives.",
+   "id": "it_179518281496117",
+   "name": "Apache Tika",
+   "url": "https://tika.apache.org/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "The classic browser UI for Stable Diffusion: txt2img, img2img, inpainting, upscaling and a large extension ecosystem.",
+   "id": "it_179518553498422",
+   "name": "Stable Diffusion WebUI",
+   "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Simplified Stable Diffusion interface that hides the settings: focus on the prompt and get high quality images with sensible defaults.",
+   "id": "it_179518553498423",
+   "name": "Fooocus",
+   "url": "https://github.com/lllyasviel/Fooocus",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Official inference repository for the FLUX.1 image models: text-to-image and editing weights with reference code for running them locally.",
+   "id": "it_179518553498424",
+   "name": "FLUX.1 (Black Forest Labs)",
+   "url": "https://github.com/black-forest-labs/flux",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Plugin that brings AI image generation into Krita: inpaint and outpaint on the canvas, live painting and control layers.",
+   "id": "it_179518553498425",
+   "name": "Krita AI Diffusion",
+   "url": "https://github.com/Acly/krita-ai-diffusion",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Meta's promptable segmentation model: cut any object out of an image from a point, box or text prompt, with weights and inference code.",
+   "id": "it_179518553498426",
+   "name": "Segment Anything",
+   "url": "https://github.com/facebookresearch/segment-anything",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI video generation from Luma: turn text or images into short clips with camera motion, then iterate in the web app and API.",
+   "id": "it_179518553498427",
+   "name": "Luma Dream Machine",
+   "url": "https://lumalabs.ai/app",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "AI music generator: describe a song and get vocals plus instruments in seconds, with style control and commercial plans.",
+   "id": "it_179518553498428",
+   "name": "Suno",
+   "url": "https://suno.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "AI music creation platform for full songs with vocals, extendable sections, remixing and stem downloads.",
+   "id": "it_179518553498429",
+   "name": "Udio",
+   "url": "https://www.udio.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Text-prompted generative audio model: speech, music, sound effects and laughter with multilingual voices and speaker prompts.",
+   "id": "it_179518553498430",
+   "name": "Bark",
+   "url": "https://github.com/suno-ai/bark",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Open-source text-to-speech with flow matching: clone a voice from a few seconds of reference audio and synthesise fluent speech.",
+   "id": "it_179518553498431",
+   "name": "F5-TTS",
+   "url": "https://github.com/SWivid/F5-TTS",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Small open-weight TTS model with 82M parameters that runs fast on CPU and GPU while keeping natural sounding voices.",
+   "id": "it_179518553498432",
+   "name": "Kokoro TTS",
+   "url": "https://github.com/hexgrad/kokoro",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Voice conversion toolkit: train a voice model from under 10 minutes of audio and convert singing or speech while keeping the performance.",
+   "id": "it_179518553498433",
+   "name": "RVC",
+   "url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "OCR, layout analysis, reading order and table recognition in 90+ languages, runs locally on GPU or CPU with strong PDF handling.",
+   "id": "it_179518553498434",
+   "name": "Surya",
+   "url": "https://github.com/datalab-to/surya",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Transforms complex PDFs and Office documents into LLM-ready markdown or JSON, keeping formulas, tables and layout intact.",
+   "id": "it_179518553498435",
+   "name": "MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Free open-source cross-platform video editor for Windows, macOS and Linux with a wide format support and no import required.",
+   "id": "it_17951856594284",
+   "name": "Shotcut",
+   "url": "https://shotcut.org/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "KDE Non-Linear Video Editor: open-source multi-track editing with proxy workflow, effects and title tools on Linux, Windows, macOS and BSD.",
+   "id": "it_17951856594285",
+   "name": "Kdenlive",
+   "url": "https://kdenlive.org/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Open-source suite for creating, editing, converting and manipulating images in 200+ formats, usable from the command line and many languages.",
+   "id": "it_17951856594286",
+   "name": "ImageMagick",
+   "url": "https://imagemagick.org/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "High-performance Node.js image processing: fast resize, crop, rotate and convert for JPEG, PNG, WebP and TIFF in pipelines.",
+   "id": "it_17951856594287",
+   "name": "Sharp",
+   "url": "https://sharp.pixelplumbing.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Takes full-page screenshots and turns them into images or PDFs directly in the browser, with annotation and upload.",
+   "id": "it_1795192154209012",
+   "name": "Fireshot",
+   "url": "https://getfireshot.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_down",
+   "desc": "Browser extension that downloads video and audio from thousands of sites, with format conversion and batch capture.",
+   "id": "it_1795192154209013",
+   "name": "Video DownloadHelper",
+   "url": "https://downloadhelper.net",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Screenshot and screen recording extension for browsers: capture full pages, selected areas and video, then annotate.",
+   "id": "it_1795192154209020",
+   "name": "Nimbus Screenshot",
+   "url": "https://thefusebase.com/screenshot",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Takes a screenshot of an entire scrolling webpage in one click and exports it as PNG, JPEG or PDF.",
+   "id": "it_1795192154209021",
+   "name": "GoFullPage",
+   "url": "https://gofullpage.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Offline drag-and-drop file converter for Windows and Linux: images, PDF, Word, Excel, video, audio and e-books without uploading anything.",
+   "id": "it_1795194880700008",
+   "name": "Filee",
+   "url": "https://filee.sh",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Screen recorder that turns plain recordings into polished demos with automatic zooms, styled backgrounds and an editable cursor.",
+   "id": "it_1795194880700009",
+   "name": "OpenScreen",
+   "url": "https://getopenscreen.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Graphical shell for FFmpeg that converts, compresses and cuts media files through presets instead of long command lines.",
+   "id": "it_1795194880700012",
+   "name": "FFToolBox",
+   "url": "https://github.com/MartyFiles/FFToolBox",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Community hub for Stable Diffusion, Flux and video models: browse checkpoints and LoRAs, read prompts and generate images in the browser.",
+   "id": "it_1795194880700013",
+   "name": "Civitai",
+   "url": "https://civitai.com",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Runs MiniMax H3 video generation locally on consumer GPUs from 8 GB of VRAM, as a ComfyUI plugin with hardware-adaptive kernels and one-click launchers.",
+   "id": "it_1795551937483001",
+   "name": "FreeVideo",
+   "url": "https://github.com/FlashML-org/FreeVideo",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Offline Linux app that indexes every screenshot with PaddleOCR and SQLite, so any old screenshot can be found by the text inside it.",
+   "id": "it_1795770916735003",
+   "name": "gyotaku",
+   "url": "https://github.com/xevrion/gyotaku",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Free open-source cross-platform video editor and CapCut alternative: cut, arrange and export clips on macOS, Windows and Linux without a subscription.",
+   "id": "it_1795770916735006",
+   "name": "Concat",
+   "url": "https://github.com/jub0t/Concat",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Clones your voice locally and reads any text in 60+ languages, or dubs videos into another language in your own voice, with Whisper and TTS running offline on your computer.",
+   "id": "it_1797004455577012",
+   "name": "MimVox",
+   "url": "https://github.com/tarpetos/mimvox",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Napkin AI: paste your text and it turns into diagrams and visuals automatically; the free plan gives you 500 AI credits a week for revision visuals.",
+   "id": "it_1797099833581000086",
+   "name": "Napkin AI",
+   "url": "https://www.napkin.ai/",
+   "free": "freemium",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Generate or browse beautiful color combinations for your designs.",
+   "id": "it_1797099833581000097",
+   "name": "Coolors",
+   "url": "https://coolors.co/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Open-source illustrations for any idea you can imagine and create. Build beautiful websites, products and applications with your color, for free.",
+   "id": "it_1797099833581000098",
+   "name": "unDraw",
+   "url": "https://undraw.co/",
+   "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Wireframe.cc is an innovative low-fidelity wireframing tool. Designers create and share better wireframes with a set of powerful, intuitive tools.",
+   "id": "it_1797099833581000099",
+   "name": "wireframe.cc",
+   "url": "https://wireframe.cc/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "A library of 170 user interface and persuasive design patterns. Learn when, why and how to use each pattern, with real-world examples.",
+   "id": "it_1797099833581000100",
+   "name": "UI Patterns",
+   "url": "https://ui-patterns.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Discover the newest hand-picked color palettes of Color Hunt. Get color inspiration for your design and art projects.",
+   "id": "it_1797099833581000101",
+   "name": "Color Hunt",
+   "url": "https://colorhunt.co/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Browse trending color palettes, discover curated color combinations and themes, and find inspiration for branding, social media, web, and more.",
+   "id": "it_1797099833581000102",
+   "name": "Adobe Color",
+   "url": "https://color.adobe.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "MockUPhone is a free tool that helps you wrap app screenshots in different mobile devices. Support iPhone mockup, iPad mockup, Android mockup and TV mockup.",
+   "id": "it_1797099833581000143",
+   "name": "MockUPhone",
+   "url": "https://mockuphone.com/",
+   "free": "free",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Turn your code into beautiful images. Choose from a range of syntax colors, hide or show the background, and toggle between a dark and light window.",
+   "id": "it_1797099833581000144",
+   "name": "ray.so",
+   "url": "https://ray.so/",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it_179737736107301006",
+   "name": "Google Vids Screen Recorder",
+   "desc": "Chrome extension: record screen and camera in Chrome with one click (up to 30 min), then preview, edit and share the video in Google Vids.",
+   "url": "https://chromewebstore.google.com/detail/google-vids-screen-record/iklnnbgdcppplombffihcijanngoeifm",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107301010",
+   "name": "ScreenPal - Screen Recorder & Video Editor",
+   "desc": "Chrome extension: record screen and webcam, take screenshots, and edit videos and images in the browser, then share recordings with one click.",
+   "url": "https://screenpal.com",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107301013",
+   "name": "ViiTor Translate - AI Translation & Real-Time Bilingual Subtitles",
+   "desc": "Chrome extension: real-time AI translation and bilingual subtitles for browser audio - live streams, videos and meetings transcribed in 19 languages.",
+   "url": "https://www.viitor.info",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107301014",
+   "name": "Zight Screen Recorder, Screenshot App",
+   "desc": "Chrome extension: screen and webcam recorder, screenshot and GIF maker - annotate captures and share instantly via short links to Slack, Gmail or Jira.",
+   "url": "https://zight.com",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107301019",
+   "name": "Cursorful - Screen Recorder with Auto Zoom",
+   "desc": "Chrome extension: screen recorder with automatic zooms and pans following clicks - edit zoom timing, backgrounds and aspect ratios, share by link.",
+   "url": "https://cursorful.com",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107301020",
+   "name": "Noise Cancelling App",
+   "desc": "Chrome extension: AI microphone noise cancellation for calls, streams and recording - removes traffic, keyboard and background noise in real time.",
+   "url": "https://webcameffects.app/en",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107302014",
+   "name": "Font Finder",
+   "desc": "Chrome extension: font inspector that detects the font, size, color and CSS styles of any page element and copies the details to the clipboard.",
+   "url": "https://chromewebstore.google.com/detail/font-finder/bhiichidigehdgphoambhjbekalahgha",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_179737736107302022",
+   "name": "PerfectPixel by WellDoneCode (pixel perfect)",
+   "desc": "Chrome extension: overlays a design mockup image on any live page with adjustable opacity and position for pixel-perfect comparison against the coded page.",
+   "url": "https://welldonecode.com",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107302024",
+   "name": "Jam",
+   "desc": "Chrome extension: screen recorder for software teams to capture bugs and feedback with auto-attached console logs, network requests and device context.",
+   "url": "https://jam.dev",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107303009",
+   "name": "Voice In - Voice Typing & Speech-to-Text Dictation",
+   "desc": "Chrome extension: voice typing and speech-to-text dictation in any web text field - Gmail, Docs, ChatGPT and 10,000+ sites - in 50+ languages with voice punctuation commands.",
+   "url": "https://dictanote.co",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107304007",
+   "name": "Smallpdf - Edit, Convert, Compress, & AI Summarize PDF",
+   "desc": "Chrome extension for Smallpdf online PDF tools: edit, compress, convert, merge, split, sign and AI-summarize PDFs in the browser, including converting to Word, Excel and PowerPoint.",
+   "url": "https://smallpdf.com",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107304015",
+   "name": "Video Downloader Plus",
+   "desc": "Chrome extension: detects and downloads videos from any website, capturing HLS, DASH and MP4 streams up to 8K, merging audio and video, converting formats and casting to TV.",
+   "url": "https://vidow.io",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107305003",
+   "name": "Screencastify - Screen Video Recorder",
+   "desc": "Chrome extension: screen recorder for tab, desktop and webcam with browser editing, voiceovers in 90+ languages, sharing links and interactive questions for education videos.",
+   "url": "https://www.screencastify.com",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107306001",
+   "name": "Image downloader - Imageye",
+   "desc": "Chrome extension: find, filter by size/URL, preview and bulk download all images on a web page; convert WebP/JPG/PNG, copy URLs, side panel.",
+   "url": "https://imageye.net",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107306002",
+   "name": "Adobe Photoshop",
+   "desc": "Chrome extension: collect web images by right-click, remove background, adjust brightness/contrast/saturation, crop to social presets and export.",
+   "url": "https://photoshop.adobe.com",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107306003",
+   "name": "Sumopaint - Online Image Editor",
+   "desc": "Chrome extension: opens Sumopaint online painting and image editor with layers, 300+ brushes, blending modes, filters, selections and clone stamp.",
+   "url": "https://paint.sumo.app",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107306004",
+   "name": "Bulk Image Downloader",
+   "desc": "Chrome extension: bulk download images from current or multiple tabs at once, filter/sort by size and type, supports AVIF/WebP/SVG and AI images.",
+   "url": "https://chromewebstore.google.com/detail/bulk-image-downloader/lamfengpphafgjdgacmmnpakdphmjlji",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107306005",
+   "name": "Web Paint for Google Chrome",
+   "desc": "Chrome extension: draw, highlight and annotate directly on any website with pen, shapes, text and spray tools; export, print or screenshot the result.",
+   "url": "https://chromewebstore.google.com/detail/web-paint-for-google-chro/efifccmcdofkcjcleapkaeedlhcejcmd",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107306006",
+   "name": "Remove background",
+   "desc": "Chrome extension: remove image backgrounds with AI in the browser - select or upload an image and download a transparent PNG, no sign-up needed.",
+   "url": "https://cutoutly.com",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107306007",
+   "name": "PromptCard - Image to Prompt AI",
+   "desc": "Chrome extension: right-click any image or capture a page area to generate a detailed AI image prompt in English, Chinese, Japanese or JSON.",
+   "url": "https://chromewebstore.google.com/detail/promptcard-image-to-promp/pdiegjclbkenbildadfjggoidpkplbmd",
+   "cat": "ai_image"
+  },
+  {
+   "id": "it_179737736107306008",
+   "name": "imgur Uploader",
+   "desc": "Chrome extension: right-click upload images and screenshots to Imgur anonymously or to your Imgur account, with area-capture upload.",
+   "url": "https://chromewebstore.google.com/detail/imgur-uploader/lcpkicdemehhmkjolekhlglljnkggfcf",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107306009",
+   "name": "Peel Banana",
+   "desc": "Chrome extension: remove Gemini AI watermarks from images locally in one click, drop-and-download, batch processing, images never uploaded.",
+   "url": "https://chromewebstore.google.com/detail/peel-banana/cngdhnfjakplnhplnmlgjalmfcochdgj",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107306010",
+   "name": "Fontpair",
+   "desc": "Chrome extension: hover-inspect fonts, weight, size and colors on any website; extract palettes, check WCAG contrast and export CSS variables.",
+   "url": "https://fontpair.co",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_179737736107307003",
+   "name": "FetchV - Video Downloader for m3u8 & hls",
+   "desc": "Chrome extension: download HLS (m3u8), DASH (mpd), MP4 and WebM videos and live streams, merge segments into MP4, extract audio and subtitles.",
+   "url": "https://fetchv.net",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107307004",
+   "name": "Equalizer for Chrome browser",
+   "desc": "Chrome extension: 10-band browser audio equalizer with 21 genre presets, editable saved profiles, bass boost and preamp volume control.",
+   "url": "https://chromewebstore.google.com/detail/equalizer-for-chrome-brow/abikfbojmghmfjdjlbagiamkinbmbaic",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107310007",
+   "name": "Telegram Video Downloader - TVDownloader",
+   "desc": "Chrome extension: downloads videos, images and audio from Telegram Web in one click, including private-group media, with original file titles.",
+   "url": "https://tvdownloader.com",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107312010",
+   "name": "AliSave Plus - Download AliExpress Images",
+   "desc": "Chrome extension: bulk-download AliExpress product images and videos, including variations and description photos, for dropshipping listings.",
+   "url": "https://alisaveplus.com",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107313014",
+   "name": "Screenshot YouTube Video",
+   "desc": "Chrome extension: extract a clean frame from YouTube and OK.ru videos in one click and save it as a JPG image at maximum quality.",
+   "url": "https://chromewebstore.google.com/detail/screenshot-youtube-video/lnaahdmijnjnmgaalacdgakieangpjgp",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107313018",
+   "name": "Mass Downloader for IG - Safe Bulk Download | SodaFox",
+   "desc": "Chrome extension: bulk download Instagram photos, videos, Reels, Stories and Highlights to your computer or Google Drive, skipping duplicates.",
+   "url": "https://igmate.net",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107313019",
+   "name": "Pinterest Love: Pinterest Screenshot Saver++",
+   "desc": "Chrome extension: save web page screenshots and images to Pinterest boards, visually search similar pins and list all pinnable images on a page.",
+   "url": "https://chromewebstore.google.com/detail/pinterest-love-pinterest/nkabooldphfdjcbhcodblkfmigmpchhi",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107314012",
+   "name": "Textomap: Generate maps from text in seconds",
+   "desc": "Chrome extension: scans text on web pages, docs and social posts, locates mentioned places and builds an interactive map alongside your browsing to save and edit.",
+   "url": "https://textomap.com",
+   "cat": "design_maps"
+  },
+  {
+   "id": "it_179737736107316008",
+   "name": "Copyfish Free OCR Software",
+   "desc": "Chrome extension OCR: extracts editable, copyable text from any image, video frame or PDF screenshot and can translate it; quick-switch buttons for up to three OCR languages.",
+   "url": "https://ocr.space",
+   "cat": "media_ocr"
+  },
+  {
+   "id": "it_179737736107316010",
+   "name": "Substital: Add subtitles to videos and movies",
+   "desc": "Chrome extension: adds external subtitles (SRT) to videos on Netflix, YouTube, Disney+ and other streaming sites; subtitle search, drag-drop upload, sync fix and font/colour settings.",
+   "url": "https://substital.com",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107317014",
+   "name": "Save Image As PNG",
+   "desc": "Chrome extension: saves any image as PNG from the right-click menu; batch-saves all page images as a ZIP, with keyboard shortcuts and custom filename templates.",
+   "url": "https://chromewebstore.google.com/detail/save-image-as-png/piigjafeabajlmjkcmcemimcoaekbjmh",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107326002",
+   "name": "21st.dev",
+   "desc": "Library of 12,000+ crafted React and Tailwind CSS components and templates from design engineers; browse, preview live, install free.",
+   "url": "https://21st.dev/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107326039",
+   "name": "AmuseAI",
+   "desc": "Local AI studio on Windows PC for images, video, audio and text generation; fully local, no account or subscription.",
+   "url": "https://github.com/saddam213/amuseai",
+   "cat": "ai_image"
+  },
+  {
+   "id": "it_179737736107326045",
+   "name": "Ant Design Vue",
+   "desc": "Enterprise-grade Ant Design component library for Vue 2/3 with SSR and Electron support.",
+   "url": "https://antdv.com/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107326062",
+   "name": "Archlang",
+   "desc": "Floor-plan language compiled to precise SVG, DXF and PDF with geometric checks and AI-agent support.",
+   "url": "https://archlang.uk/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107326067",
+   "name": "ArtCraft Studio",
+   "desc": "AI image and video studio with precise compositing, 3D scene staging and model choice; no subscription or vendor lock-in.",
+   "url": "https://getartcraft.com/",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107326082",
+   "name": "Avm",
+   "desc": "Reference AV2 video codec (successor to AV1) from Alliance for Open Media: encoder, decoder and bitstream conformance tests.",
+   "url": "https://github.com/aomediacodec/avm",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107326088",
+   "name": "BananaSplit",
+   "desc": "Virtual audio mixer for Linux, Windows and macOS: six input strips, five buses, multitrack recording, VBAN and MIDI.",
+   "url": "https://bananasplit.tech/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107326093",
+   "name": "BentoPDF",
+   "desc": "Browser-based PDF toolkit with 100+ tools (convert, edit, merge, secure); files never leave your device, Docker self-hosting.",
+   "url": "https://www.bentopdf.com/",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107326097",
+   "name": "bg0",
+   "desc": "Local background remover: drop a photo, get a transparent PNG; the AI model runs in your browser, nothing is uploaded.",
+   "url": "https://bg0.dev/",
+   "cat": "ai_image"
+  },
+  {
+   "id": "it_179737736107326115",
+   "name": "Brag",
+   "desc": "Agent skill that turns any project into a 20-second launch video with music, motion and share copy, in one command.",
+   "url": "https://latent-spaces.github.io/brag/",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107327006",
+   "name": "BUI",
+   "desc": "Native UI widgets from Blender exposed as a C library for Python, Rust, JavaScript, C++ and Dear ImGui apps.",
+   "url": "https://bui.preetham.top",
+   "cat": "design_ui",
+   "github": "https://github.com/ppmpreetham/BUI"
+  },
+  {
+   "id": "it_179737736107327013",
+   "name": "Cap",
+   "desc": "Open-source screen recorder and async video messenger for macOS and Windows, with custom S3 storage support.",
+   "url": "https://cap.so",
+   "cat": "media_video",
+   "github": "https://github.com/CapSoftware/Cap"
+  },
+  {
+   "id": "it_179737736107327017",
+   "name": "Capso",
+   "desc": "Free native macOS screenshot and screen-recording app in Swift, positioned as a CleanShot X alternative.",
+   "url": "https://www.awesomemacapp.com/app/capso",
+   "cat": "media_video",
+   "github": "https://github.com/lzhgus/Capso"
+  },
+  {
+   "id": "it_179737736107327018",
+   "name": "Colspan",
+   "desc": "Drag-and-drop HTML email template editor with preset blocks and clean HTML or JSON export, self-hostable.",
+   "url": "https://colspan.dev",
+   "cat": "design_tools",
+   "github": "https://github.com/colspan-dev/colspan"
+  },
+  {
+   "id": "it_179737736107327020",
+   "name": "Castopod",
+   "desc": "Self-hosted podcast hosting with fediverse integration, IABv2 analytics and Podcasting 2.0 support.",
+   "url": "https://castopod.org",
+   "cat": "media",
+   "github": "https://github.com/ad-aures/castopod"
+  },
+  {
+   "id": "it_179737736107327030",
+   "name": "CHRIST IS ASCii",
+   "desc": "Browser studio that turns photos into animated, fluid ASCII art with real-time motion and 4K export.",
+   "url": "https://christ-is-ascii.pages.dev",
+   "cat": "media_img",
+   "github": "https://github.com/ovco/christ-is-ascii"
+  },
+  {
+   "id": "it_179737736107327034",
+   "name": "Cinelerra GG Infinity",
+   "desc": "Free professional video editor for Linux with a full post-production feature set.",
+   "url": "https://www.cinelerra-gg.org/en",
+   "cat": "media_video",
+   "github": "https://github.com/cinelerra-gg/cinelerra-gg"
+  },
+  {
+   "id": "it_179737736107327049",
+   "name": "Clipp RS",
+   "desc": "Lightweight Windows 11 game clip recorder that saves the last 30 seconds of gameplay with one key press.",
+   "url": "https://ohne-b.github.io/clipp-rs",
+   "cat": "media_video",
+   "github": "https://github.com/ohne-b/clipp-rs"
+  },
+  {
+   "id": "it_179737736107327069",
+   "name": "ComfyUI-Copilot",
+   "desc": "AI assistant plugin for ComfyUI that builds, debugs and optimizes image-generation workflows from natural-language prompts.",
+   "url": "https://github.com/ATH-MaaS/ComfyUI-Copilot",
+   "cat": "ai_image"
+  },
+  {
+   "id": "it_179737736107327074",
+   "name": "Compositor",
+   "desc": "Mac photo editor with a Photoshop-style layer system, MIT-licensed and native on Apple silicon.",
+   "url": "https://robbietilton.com/compositor",
+   "cat": "media_img",
+   "github": "https://github.com/robbietilton/Compositor"
+  },
+  {
+   "id": "it_179737736107327100",
+   "name": "darktable",
+   "desc": "Non-destructive RAW photo editor with a photo library and GPU-accelerated processing for photographers.",
+   "url": "https://www.darktable.org",
+   "cat": "media_img",
+   "github": "https://github.com/darktable-org/darktable"
+  },
+  {
+   "id": "it_179737736107327111",
+   "name": "Deviload",
+   "desc": "yt-dlp desktop downloader with a media library, YouTube Music player and built-in video editor.",
+   "url": "https://github.com/pronexsteam/deviload",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107327113",
+   "name": "Diction",
+   "desc": "Open-source self-hosted speech-to-text gateway powering iPhone voice dictation in any app, with no word limits or tracking.",
+   "url": "https://diction.one",
+   "cat": "ai_voice",
+   "github": "https://github.com/DictionLabs/Diction"
+  },
+  {
+   "id": "it_179737736107328003",
+   "name": "DMXCraft",
+   "desc": "DMX stage-lighting controller for Windows, macOS and Linux with scene banks, a show timeline, 3D visualizer and OBS sync.",
+   "url": "https://justinschweiger.github.io/DMXCraft/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107328010",
+   "name": "dograh",
+   "desc": "Visual builder for voice agents with full telephony support; self-hosted alternative to Vapi and Retell AI, BSD-2-Clause.",
+   "url": "https://app.dograh.com/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107328020",
+   "name": "Drift",
+   "desc": "Desktop video editor with multi-track timeline, AI captions and GPU effects; GPL-3.0, no account, watermark or subscription.",
+   "url": "https://cutwire.org/drift/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107328033",
+   "name": "Effekseer",
+   "desc": "Visual particle-effects editor for games; exports to Unity, Unreal, Godot, DxLib and Cocos2d-x with runtime libraries included.",
+   "url": "https://github.com/effekseer/effekseer",
+   "cat": "design_anim"
+  },
+  {
+   "id": "it_179737736107328052",
+   "name": "ExcalidrawZ",
+   "desc": "Native Excalidraw app for Mac, iPad and iPhone with local files, iCloud sync, version history and optional AI help.",
+   "url": "https://excalidrawz.chocoford.com/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107328053",
+   "name": "Excaliself",
+   "desc": "Self-hosted team whiteboard built on the official Excalidraw canvas, with live collaboration, shared folders and Postgres storage.",
+   "url": "https://excaliself.com/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107328067",
+   "name": "Fish Speech",
+   "desc": "Text-to-speech with voice cloning, natural-language emotion tags and multi-character scenes; multilingual, self-hosted Python.",
+   "url": "https://speech.fish.audio/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107328068",
+   "name": "Fizgig",
+   "desc": "Fine-tune and train LoRA models for image, video and music generation locally on a consumer GPU, no cloud account or fees.",
+   "url": "https://github.com/shootthesound/fizgig",
+   "cat": "ai_image"
+  },
+  {
+   "id": "it_179737736107328071",
+   "name": "Flameshot",
+   "desc": "Open-source screenshot tool with annotation and editing features for fast visual communication on desktop.",
+   "url": "https://flameshot.org/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107328076",
+   "name": "Flowblade",
+   "desc": "Free multitrack non-linear video editor for Linux with compositing tools, built for cutting video without a subscription.",
+   "url": "https://jliljebl.github.io/flowblade/index.html",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107328080",
+   "name": "Fluent-Qt",
+   "desc": "Fluent/WinUI-style controls for Qt Widgets in C++17, with CMake integration, PySide6 bindings and WebAssembly support.",
+   "url": "https://calvinhxx.github.io/Fluent-Qt/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107328083",
+   "name": "FluidVoice",
+   "desc": "On-device AI dictation that turns speech into polished text in 40+ languages; free macOS app, zero cloud dependency.",
+   "url": "https://fluidvoice.com",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107328103",
+   "name": "FreeFlow",
+   "desc": "AI voice dictation for macOS with context-aware cleanup and custom vocabulary; nothing is sent to a FreeFlow server.",
+   "url": "https://freeflow.zachlatta.com/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107328105",
+   "name": "Freero",
+   "desc": "Open-source collaborative whiteboard for teams and AI agents, syncing decisions out to Jira, Linear or GitHub.",
+   "url": "https://freero.app/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107328110",
+   "name": "FU Flow",
+   "desc": "Local voice dictation for Windows and Ubuntu powered by Whisper, in 99 languages, with no account, cap or subscription.",
+   "url": "https://fuckyouflow.app/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107329006",
+   "name": "Ghostscript",
+   "desc": "Renderer and interpreter for PDF, PostScript, PCL and XPS files, used in print and document pipelines.",
+   "url": "https://ghostscript.com/",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107329028",
+   "name": "Gpui",
+   "desc": "GPU-accelerated Rust UI framework from the Zed team, React-like view model, 120fps rendering on macOS, Windows, Linux and web.",
+   "url": "https://gpui.rs/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107329030",
+   "name": "GrapesJS",
+   "desc": "Embeddable drag-and-drop web builder framework for adding page and email editors to CMS and SaaS products.",
+   "url": "https://grapesjs.com/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107329052",
+   "name": "Hex",
+   "desc": "Local speech-to-text dictation for Mac, Windows and Linux: hold a shortcut, speak, and the transcript is pasted at the cursor.",
+   "url": "https://anoma.ly/hex/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107329064",
+   "name": "HRConvert2",
+   "desc": "Self-hosted file converter for 530+ formats that keeps files private and deletes them on a schedule you set.",
+   "url": "https://github.com/zelon88/hrconvert2",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107329067",
+   "name": "humla",
+   "desc": "Mac meeting summarizer with no bot: records mic and system audio, transcribes on-device with Whisper and tags speakers offline.",
+   "url": "https://humla.team/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107329070",
+   "name": "Anarlog",
+   "desc": "Local-first AI meeting notepad, formerly Hyprnote. Transcribes and summarizes meetings without a bot and stores notes locally in SQLite.",
+   "url": "https://anarlog.so/",
+   "cat": "ai_voice",
+   "github": "https://github.com/fastrepl/anarlog",
+   "license": "MIT"
+  },
+  {
+   "id": "it_179737736107329077",
+   "name": "image-optimizer",
+   "desc": "Desktop app to optimize JPEG, PNG, GIF and SVG locally; no uploads, no subscription, files never leave your machine.",
+   "url": "https://github.com/antonreshetov/image-optimizer",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107329082",
+   "name": "inspo",
+   "desc": "Library of 832 production sites as design reference for AI coding agents, with captures, components and a DESIGN.md per site.",
+   "url": "https://inspomcp.dev/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107329102",
+   "name": "Jasna",
+   "desc": "GPU-accelerated video and image restoration that detects and repairs pixelated mosaic regions; AGPL-3.0.",
+   "url": "https://github.com/Kruk2/jasna",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107329109",
+   "name": "JuiceMount",
+   "desc": "Mac app to edit video directly off your NAS: it streams only the blocks your editor needs instead of copying whole files.",
+   "url": "https://juicemount.com/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107329115",
+   "name": "Kap",
+   "desc": "macOS screen recorder that exports GIF, MP4, WebM or APNG, made for demos, bug reports and quick product clips.",
+   "url": "https://getkap.co/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107330003",
+   "name": "KathaCut",
+   "desc": "Offline video editor with AI captions and animated subtitles on a real timeline, built for Malayalam creators; GPL-3.0, no account needed.",
+   "url": "https://kathacut.app/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107330034",
+   "name": "Lap",
+   "desc": "Local-first photo library manager for macOS, Windows and Linux with on-device AI search, face clustering and folder-based organization.",
+   "url": "https://julyx10.github.io/lap/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107330062",
+   "name": "LiveCaptions-Translator",
+   "desc": "Windows app turning any system audio into real-time translated subtitles via Windows Live Captions plus an LLM or translation API.",
+   "url": "https://github.com/SakiRinn/LiveCaptions-Translator",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107330078",
+   "name": "LTX Desktop",
+   "desc": "Desktop app generating AI videos locally with LTX models on your own GPU or Apple Silicon, on Windows/Linux/macOS, no cloud fees.",
+   "url": "https://github.com/Lightricks/LTX-Desktop",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107330088",
+   "name": "Maglev",
+   "desc": "Android download manager combining a torrent client, streaming-video saver and ad-blocking browser, with no ads and no account.",
+   "url": "https://harshdayal.dev/maglev",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107330096",
+   "name": "manim",
+   "desc": "Python animation engine creating programmatic math animations, designed for explanatory videos like those on 3Blue1Brown.",
+   "url": "https://github.com/3b1b/manim",
+   "cat": "design_anim"
+  },
+  {
+   "id": "it_179737736107330106",
+   "name": "material-ui",
+   "desc": "React component library implementing Google Material Design (MUI), production-ready and MIT licensed.",
+   "url": "https://mui.com/material-ui/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107331035",
+   "name": "MuseScore",
+   "desc": "Free open-source music notation software for composing, playback and printing sheet music on desktop.",
+   "url": "https://musescore.org/en",
+   "cat": "media"
+  },
+  {
+   "id": "it_179737736107331040",
+   "name": "MyPaint",
+   "desc": "Distraction-free digital painting app for graphics tablets: expressive brushes and an infinite canvas; GPL-2.0.",
+   "url": "https://www.mypaint.app/en/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107331049",
+   "name": "Natron",
+   "desc": "Free GPL-2.0 node-based VFX compositing software for Linux, macOS and Windows, in the style of Nuke and Fusion.",
+   "url": "https://natrongithub.github.io/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107331081",
+   "name": "Nyxiontech PDF Tools",
+   "desc": "Browser-only PDF tools (convert, merge, sign, redact, OCR) with no uploads, accounts or daily limits; files never leave your browser.",
+   "url": "https://tools.nyxiontech.com/",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107331083",
+   "name": "OCRmyPDF",
+   "desc": "Adds a searchable OCR text layer to scanned PDFs using Tesseract; MPL-2.0, packages for Linux, macOS and Windows.",
+   "url": "https://github.com/ocrmypdf/ocrmypdf",
+   "cat": "media_ocr"
+  },
+  {
+   "id": "it_179737736107331084",
+   "name": "Odd Snap",
+   "desc": "Free Windows screenshot/screen-recording tool with annotation, OCR text copying, auto-redaction and a recording editor.",
+   "url": "https://jasperdevs.github.io/odd-snap/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107331092",
+   "name": "Omi",
+   "desc": "Open-source wearable pendant and screen assistant that records conversations, transcribes and summarizes them into searchable memory; MIT.",
+   "url": "https://www.omi.me/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107331104",
+   "name": "Open Prompter",
+   "desc": "Free open-source teleprompter for iPhone/iPad that reads your Markdown files following your voice, on-device only.",
+   "url": "https://openprompter.app/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107331116",
+   "name": "Openfilm",
+   "desc": "AI video agent that turns any coding agent into a film studio: videos as local web folders, edited live in Studio, no account.",
+   "url": "https://openfilm.dev/",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107331118",
+   "name": "OpenFlowKit",
+   "desc": "Local-first diagram canvas for architecture and flowcharts that you draw or describe as code; project context stays on your machine.",
+   "url": "https://openflowkit.com/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107332003",
+   "name": "openless",
+   "desc": "Local-first dictation for macOS and Windows: hold a key, speak, and get AI-polished text at the cursor using your own ASR and LLM keys.",
+   "url": "https://github.com/Open-Less/openless",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107332004",
+   "name": "Openlive",
+   "desc": "Local voice and vision layer for AI agents with on-device speech processing, barge-in support and any-model provider choice, Apache-2.0.",
+   "url": "https://openlive.dev/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107332017",
+   "name": "OpenShot",
+   "desc": "Free cross-platform video editor for Linux, macOS and Windows with timeline editing tools aimed at beginners and hobbyists.",
+   "url": "https://www.openshot.org/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107332018",
+   "name": "Opensource UI",
+   "desc": "Copy-paste React and Next.js component library: 200+ TypeScript + Tailwind CSS v4 components with device mockups and live previews, MIT.",
+   "url": "https://opensourceui.in/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107332020",
+   "name": "Openspline",
+   "desc": "Open-source talking-avatar engine to add synchronized avatar video to voice AI agents in Python or Node, self-hosted or Openspline Cloud.",
+   "url": "https://www.openspline.dev/",
+   "cat": "ai_avatar"
+  },
+  {
+   "id": "it_179737736107332025",
+   "name": "Opentoonz",
+   "desc": "Open-source 2D animation software used by Studio Ghibli productions, free for personal and commercial work with bitmap and vector tools.",
+   "url": "https://opentoonz.github.io/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107332026",
+   "name": "OpenTubeX",
+   "desc": "Privacy-first YouTube client for desktop and mobile with SponsorBlock, downloads and encrypted sync, no ads or Google tracking.",
+   "url": "https://opentubex.org/",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107332034",
+   "name": "Optimo",
+   "desc": "CLI to optimize and convert images and videos with format-specific presets on top of ImageMagick and FFmpeg defaults.",
+   "url": "https://optimo.microlink.io/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107332064",
+   "name": "Parrotflow",
+   "desc": "Programmable macOS dictation that turns speech into formatted text with custom rules, scripts and on-device models; no cloud audio.",
+   "url": "https://parrotflow.io/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107332065",
+   "name": "Parson",
+   "desc": "Self-hosted music library host that streams your local folder to Windows, macOS, Linux and the web, GPL-3.0 with no account needed.",
+   "url": "https://parson.dev/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107332072",
+   "name": "pdf-inspector",
+   "desc": "Rust PDF parser that classifies text-based vs scanned documents and routes only scanned pages to OCR, outputting structured Markdown.",
+   "url": "https://firecrawl.github.io/pdf-inspector/",
+   "cat": "media_ocr"
+  },
+  {
+   "id": "it_179737736107332073",
+   "name": "PDF4QT",
+   "desc": "Desktop PDF viewer and editor for Windows and Linux: full C++ library, GUI suite and CLI tool, MIT-licensed.",
+   "url": "https://jakubmelka.github.io/",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107332075",
+   "name": "PDFsam Basic",
+   "desc": "Offline desktop PDF tools to split, merge, rotate and extract pages without uploading files to cloud services.",
+   "url": "https://pdfsam.org/download-pdfsam-basic/",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107332077",
+   "name": "PeerTube",
+   "desc": "Federated video hosting platform you control, using ActivityPub discovery and WebTorrent delivery instead of a central platform.",
+   "url": "https://joinpeertube.org/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107332078",
+   "name": "Pencil2D Animation",
+   "desc": "Hand-drawn 2D animation app with bitmap and vector tools for creating frame-by-frame cartoons, GPL-2.0 licensed.",
+   "url": "https://www.pencil2d.org/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107332083",
+   "name": "Phosphor Cam",
+   "desc": "In-browser webcam/photo filter rendering five retro effects: ASCII art, dithering, halftone, voxel and line art in realtime.",
+   "url": "https://phosphor.aroy.site/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107332086",
+   "name": "Picasso Suite",
+   "desc": "Cross-platform video editor in Rust with a DaVinci Resolve-style layout of media, cut, edit, color and deliver pages, GPL-3.0.",
+   "url": "https://fabox-os.github.io/Picasso-Suite/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107332088",
+   "name": "Pinta",
+   "desc": "Simple free painting and image editor for Linux, macOS, Windows and BSD, modeled on Paint.NET-style workflows.",
+   "url": "https://www.pinta-project.com/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107332089",
+   "name": "PipeVoice",
+   "desc": "Push-to-talk voice typing for Windows with no account or subscription, transcribing into the focused app via cloud, Whisper or offline.",
+   "url": "https://github.com/SignalEngine/PipeVoice",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107332091",
+   "name": "Pitivi",
+   "desc": "GNOME-native Linux video editor on GStreamer for quick cuts, titles, transitions and exports with a straightforward timeline UI.",
+   "url": "https://pitivi.org/",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107332092",
+   "name": "Piwigo",
+   "desc": "Self-hosted photo gallery with album hierarchies, access controls and a plugin ecosystem, GPL-licensed.",
+   "url": "https://piwigo.org/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107332094",
+   "name": "Pixelfed",
+   "desc": "Federated photo-sharing platform for the Fediverse where each server is independent and no central company controls the feed.",
+   "url": "https://pixelfed.org/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107332095",
+   "name": "Pixelle-Video",
+   "desc": "One-prompt short video generator that automates script, scene images, voice narration and music in a Streamlit app.",
+   "url": "https://ath-maas.github.io/Pixelle-Video/",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107332096",
+   "name": "PixelLoupe",
+   "desc": "macOS raw photo editor and catalog with a Lightroom-style non-destructive workflow, free and MIT-licensed.",
+   "url": "https://pixegen.net/pixelloupe/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107332097",
+   "name": "Pixtamer",
+   "desc": "Native Mac batch image tool converting, compressing, resizing and renaming to JPEG/PNG/WebP/AVIF fully on-device.",
+   "url": "https://sidhantsinha.com/apps/pixtamer",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107332098",
+   "name": "Plainsay",
+   "desc": "Free local dictation for Mac using Whisper or Parakeet models on Apple Silicon, with no account or subscription.",
+   "url": "https://plainsay.app/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107332110",
+   "name": "Popost",
+   "desc": "Recreates viral TikTok, Instagram and YouTube videos and image posts from a link using your AI agent, with open-source skills.",
+   "url": "https://popost.ai/en",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107333006",
+   "name": "Pro Wave",
+   "desc": "Logic Pro-style digital audio workstation written in pure Rust with a lock-free audio engine, piano roll, mixer and plug-in hosting for Windows, macOS and Linux.",
+   "url": "https://fabox-os.github.io/Pro-Wave/",
+   "cat": "media"
+  },
+  {
+   "id": "it_179737736107333012",
+   "name": "Pubwork",
+   "desc": "Browser-based editor for Microsoft Publisher .pub files: open, change text and images locally with no upload, then export to PDF, Word or print.",
+   "url": "https://pubwork.app/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107333013",
+   "name": "Puck",
+   "desc": "Drag-and-drop visual editor component for React apps that lets users build pages, emails and PDFs inside your product without extra dev cycles.",
+   "url": "https://puckeditor.com/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107333018",
+   "name": "Purr",
+   "desc": "Free offline dictation app for Mac: hold a key and speak anywhere, plus private meeting notes. No account, no cloud and no word cap. MIT licensed.",
+   "url": "https://purr.arunbrahma.com/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107333019",
+   "name": "Pyannote Audio",
+   "desc": "Neural building blocks for speaker diarization, identification and separation of multi-speaker recordings, running locally via PyTorch.",
+   "url": "https://www.pyannote.ai/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107333024",
+   "name": "QGIS",
+   "desc": "Free, open-source cross-platform GIS for creating, editing, visualizing and analyzing geographic and spatial data on Windows, macOS and Linux.",
+   "url": "https://qgis.org/",
+   "cat": "design_maps"
+  },
+  {
+   "id": "it_179737736107333038",
+   "name": "RawTherapee",
+   "desc": "Powerful open-source RAW photo processor with non-destructive editing, advanced color tools and support for 800+ camera models. GPL-3.0.",
+   "url": "https://rawtherapee.com/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107333040",
+   "name": "Rea Video",
+   "desc": "Open-source CLI that reverse-engineers any video shot by shot, classifying footage and extracting prompts plus a remake plan (VIDEO.md).",
+   "url": "https://reavideo.ai/en/",
+   "cat": "ai_video",
+   "github": "https://github.com/JuneYaooo/rea-video"
+  },
+  {
+   "id": "it_179737736107333044",
+   "name": "RealtimeSTT",
+   "desc": "Low-latency real-time speech-to-text library for Python with voice activity detection, wake-word activation and multi-engine transcription. MIT licensed.",
+   "url": "https://github.com/KoljaB/RealtimeSTT",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107333059",
+   "name": "Revyme",
+   "desc": "Open-source visual website builder on an infinite canvas with CMS, animations and translations, exporting clean Next.js code you own.",
+   "url": "https://revyme.com/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107333063",
+   "name": "Rostrum",
+   "desc": "Free Linux stream audio mixer that splits game, voice, mic, music and alerts into per-source buses with separate headphone and stream levels.",
+   "url": "https://getrostrum.dev/",
+   "cat": "media"
+  },
+  {
+   "id": "it_179737736107333083",
+   "name": "Screenix Chrome",
+   "desc": "Open-source Screen Studio alternative for Chrome: record any tab with auto zoom, a smooth redrawn cursor and your camera, export up to 4K.",
+   "url": "https://screenix.studio/chrome",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107333084",
+   "name": "screenshot-to-code",
+   "desc": "AI tool that converts screenshots, mockups and Figma designs into clean working code in HTML, Tailwind, React or Vue.",
+   "url": "https://screenshottocode.com/",
+   "cat": "ai_image"
+  },
+  {
+   "id": "it_179737736107333085",
+   "name": "Screenshots",
+   "desc": "Native macOS screenshot and recording app by Ciro Maciel with 8 capture modes, 13 annotation tools, OCR and GIF output. MIT licensed, no network code.",
+   "url": "https://ciromaciel.click/tools/screenshots",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107333086",
+   "name": "ScreenToGif",
+   "desc": "Windows screen recorder for GIF, APNG and video from screen recordings, webcam or sketchboard, with a built-in frame editor. LGPL-3.0.",
+   "url": "https://github.com/nickemanarin/screentogif",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_179737736107333098",
+   "name": "SenseNova-U1",
+   "desc": "SenseNova-U series unified multimodal model (8B, Apache-2.0) that generates images, edits photos and answers visual questions in one self-hosted model.",
+   "url": "https://huggingface.co/collections/sensenova/sensenova-u15",
+   "cat": "ai_image"
+  },
+  {
+   "id": "it_179737736107333099",
+   "name": "SenseVoice",
+   "desc": "Open-source ASR model family for Mandarin, Cantonese, English, Japanese and Korean with language ID, emotion and sound-event recognition; 15x faster than Whisper-Large.",
+   "url": "https://huggingface.co/spaces/FunAudioLLM/SenseVoice",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107333109",
+   "name": "Silex",
+   "desc": "Free/libre open-source visual website builder by silexlabs for creating static sites with dynamic data, aimed at designers and no-code developers.",
+   "url": "https://www.silex.me/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107333115",
+   "name": "sK1 Project",
+   "desc": "sK1 Project vector graphics tools for Linux: GPL-3.0 illustration editor tuned for print with CMYK color, ICC profiles and PDF/PostScript output.",
+   "url": "https://sk1project.net/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107334004",
+   "name": "Slatebox",
+   "desc": "Free MIT-licensed team canvas where people and AI agents draw, plan and present together; self-hostable in a single container.",
+   "url": "https://slatebox.com/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107334008",
+   "name": "Sloop Fm1",
+   "desc": "Firmware that turns an M-VAVE FM-1 into a four-track live groovebox with twelve synthesis engines and 153 factory sounds.",
+   "url": "https://github.com/isod89/sloop-fm1",
+   "cat": "media"
+  },
+  {
+   "id": "it_179737736107334020",
+   "name": "Sonarr",
+   "desc": "Automates TV episode downloads from Usenet and BitTorrent with quality upgrades and Plex or Kodi integration.",
+   "url": "https://sonarr.tv/",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107334021",
+   "name": "Sound Cache",
+   "desc": "Builds a local Mac library of TikTok, Instagram and YouTube sounds; no account, no cloud, MIT-licensed.",
+   "url": "https://soundcache.io/",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107334027",
+   "name": "Speech To Text",
+   "desc": "macOS dictation with on-device whisper.cpp: hold a hotkey, speak, and text is pasted at the cursor with no upload.",
+   "url": "https://ciromaciel.click/tools/speech-to-text",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107334030",
+   "name": "Splashdown",
+   "desc": "Private offline voice dictation for Mac and Windows with no account and no servers; speech models run locally.",
+   "url": "https://splashdown.app/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107334040",
+   "name": "Stayput",
+   "desc": "136 browser-based tools to convert, compress and edit images, PDFs, video and audio locally; files are never uploaded.",
+   "url": "https://stayput.dev/",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107334044",
+   "name": "Stenor",
+   "desc": "Windows voice dictation: hold a hotkey and speak in any app, transcribed via Google Gemini; MIT-licensed, needs a Gemini API key.",
+   "url": "https://www.stenor.app/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107334045",
+   "name": "Stirling PDF",
+   "desc": "Self-hosted PDF editor with over 50 local tools for secure PDF manipulation and automation; no files leave your server.",
+   "url": "https://www.stirling.com/",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107334049",
+   "name": "stt",
+   "desc": "Offline speech-to-text tool that converts audio and video to text with faster-whisper, outputting JSON, SRT and plain text.",
+   "url": "https://github.com/jianchang512/stt",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107334052",
+   "name": "Suhina",
+   "desc": "Free open-source DAW in Rust that works like Ableton Live, clip-launching included, and opens existing project files.",
+   "url": "https://github.com/suhina-daw/suhina-daw",
+   "cat": "media"
+  },
+  {
+   "id": "it_179737736107334062",
+   "name": "Svelte",
+   "desc": "Compiler-based web framework that turns declarative components into efficient vanilla JavaScript with no runtime overhead.",
+   "url": "https://svelte.dev/",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107334071",
+   "name": "Synfig",
+   "desc": "Free GPL 2D animation software using vector tweening and bone rigging, avoiding frame-by-frame drawing; desktop app.",
+   "url": "https://www.synfig.org/",
+   "cat": "design_anim"
+  },
+  {
+   "id": "it_179737736107334088",
+   "name": "Tela",
+   "desc": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 video/image generation on your NVIDIA GPU, streaming in as little as 3 GB VRAM.",
+   "url": "https://github.com/sfumato-ai/tela",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107334098",
+   "name": "Text To Speech",
+   "desc": "macOS text-to-speech: select text in any app, press one shortcut and hear it read aloud via online voices or offline Piper.",
+   "url": "https://ciromaciel.click/tools/text-to-speech",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107334104",
+   "name": "ThunderTalk",
+   "desc": "Free local voice input for macOS on Apple Silicon: hotkey dictation in any app and file transcription with speaker labels, no cloud.",
+   "url": "https://thundertalk.entropinia.com/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335009",
+   "name": "Transmute",
+   "desc": "Convert and compress files on your own server across 169 formats, with a web interface, user accounts, and no watermarks or upload limits.",
+   "url": "https://transmute.sh/",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107335017",
+   "name": "Tucky",
+   "desc": "Run voice dictation, meeting transcription, and searchable memory on Apple Silicon Macs. All AI runs on-device with no account or cloud needed.",
+   "url": "https://tucky.ai-juicing.com/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335028",
+   "name": "Typealoud",
+   "desc": "Run voice typing on Mac and Windows with on-device transcription, no account or subscription required.",
+   "url": "https://typealoud.app/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335030",
+   "name": "TypeUI",
+   "desc": "Open-source React UI component library built with Tailwind CSS and React Aria; copy-paste components for building interfaces quickly, including with AI assistance.",
+   "url": "https://github.com/bergside/typeui",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107335033",
+   "name": "ultrafast",
+   "desc": "Render GPU-accelerated video from a JSON document for AI agents, without a browser process; Apache-2.0 or MIT, runs on Metal and Vulkan.",
+   "url": "https://ultrafast.mov/",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107335038",
+   "name": "UniMate",
+   "desc": "Generate articulated motion for any rigged 3D skeleton from a text prompt, with no per-skeleton retraining. A SIGGRAPH Asia 2026 research model.",
+   "url": "https://linzhanmou.com/unimate/",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107335044",
+   "name": "Untitled UI React",
+   "desc": "A comprehensive, open-source React UI component library built with Tailwind CSS and React Aria for building modern web applications.",
+   "url": "https://www.untitledui.com/react",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107335045",
+   "name": "Upscayl",
+   "desc": "Transform low-resolution photos and artwork with a free, open-source AI image upscaler for Linux, macOS, and Windows.",
+   "url": "https://upscayl.org/",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_179737736107335052",
+   "name": "Vectorcraft",
+   "desc": "Open-source vector illustration editor written from scratch in pure Rust, with the pen and panel workflow illustrators expect, also running in the browser.",
+   "url": "https://getartcraft.com/apps/vectorcraft",
+   "cat": "design"
+  },
+  {
+   "id": "it_179737736107335053",
+   "name": "Vela",
+   "desc": "Run Android maps and turn-by-turn navigation without Google Play Services, using OpenStreetMap tiles, anonymous Google lookups, and no account required.",
+   "url": "https://pimpinpumpkin.github.io/Vela/",
+   "cat": "design_maps"
+  },
+  {
+   "id": "it_179737736107335056",
+   "name": "vexa",
+   "desc": "Host your own meeting bot API for Google Meet, Teams, Zoom, and Jitsi with real-time speaker-attributed transcription and Apache-2.0 licensing.",
+   "url": "https://vexa.ai/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335057",
+   "name": "Veyra-NRVideo",
+   "desc": "Run real-time GPU video enhancement on Windows with AI super resolution, denoising, HDR, and frame generation for local files and capture cards.",
+   "url": "https://github.com/Likely7/Veyra-NRVideo",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107335060",
+   "name": "VibeVoice",
+   "desc": "Generate long-form, multi-speaker text-to-speech and 60-minute speech recognition audio with Microsoft's MIT-licensed frontier voice AI family.",
+   "url": "https://microsoft.github.io/VibeVoice/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335065",
+   "name": "Voice Assistant",
+   "desc": "Voice assistant for Claude Code on Mac: wake it by name, give spoken tasks, and it answers by voice while working in your repositories, using local Whisper.",
+   "url": "https://ciromaciel.click/tools/voice-assistant",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335066",
+   "name": "VoiceToText",
+   "desc": "Run voice dictation on your Mac with one shortcut that pastes text into any app. Works offline by default, no account needed.",
+   "url": "https://voicetotext.cc/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335067",
+   "name": "VoiceInk",
+   "desc": "Run accurate voice-to-text on any Mac app using on-device AI models that require no subscription, no cloud, and no privacy compromises.",
+   "url": "https://tryvoiceink.com/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335068",
+   "name": "VoiceWink",
+   "desc": "Convert speech to text at the cursor in any Windows 11 app, using built-in offline AI for transcription and enhancement.",
+   "url": "https://voicewink.app/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335071",
+   "name": "Voquill",
+   "desc": "Write four times faster using voice input on macOS, Windows, or Linux, with local Whisper transcription, AI cleanup, and a personal glossary.",
+   "url": "https://voquill.com/dictation",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335073",
+   "name": "VoxCPM",
+   "desc": "Generate multilingual speech with an Apache-2.0 TTS model for voice cloning, voice design, and self-hosted 48kHz audio output.",
+   "url": "https://voxcpm.com/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335074",
+   "name": "Voxos",
+   "desc": "Run a self-hosted AI agent that handles phone calls, SMS, WhatsApp and web chat with memory, skills, schedules and MCP tools.",
+   "url": "https://openvoxos.com/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335077",
+   "name": "VRKA-Android",
+   "desc": "Browse and download video and audio on Android, using a private in-app browser for sites that block standard download tools.",
+   "url": "https://github.com/MaverickRox/VRKA-Android",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_179737736107335078",
+   "name": "VvvebJs",
+   "desc": "Build drag-and-drop web pages using a vanilla JavaScript page builder library. Runs on Bootstrap 5 with no dependencies, self-hosted via Git clone or Docker.",
+   "url": "https://www.vvveb.com/vvvebjs/editor.html",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_179737736107335080",
+   "name": "Wan2.2",
+   "desc": "Generate cinematic videos from text, images, or speech with an open source MoE model that runs on consumer GPUs and rivals Kling AI, Runway, and Sora.",
+   "url": "https://github.com/Wan-Video/Wan2.2",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_179737736107335088",
+   "name": "Weavon",
+   "desc": "Convert documents between Markdown, Word, HTML, and PDF in one binary. Runs 53x faster than Pandoc per the maker, with no TeX needed for PDF output.",
+   "url": "https://weavon.org/",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_179737736107335096",
+   "name": "Anysub",
+   "desc": "Run a self-hosted transcription suite (formerly Whishper) that turns audio and video into subtitles; edit in the browser and export SRT, WebVTT, or text.",
+   "url": "https://github.com/pluja/anysub",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335097",
+   "name": "whisper-asr-webservice",
+   "desc": "Run OpenAI Whisper as a self-hosted speech-to-text API with multilingual transcription, word-level timestamps, and output in SRT, JSON, VTT, and plain text.",
+   "url": "https://ahmetoner.github.io/whisper-asr-webservice/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107335099",
+   "name": "willow",
+   "desc": "Build a self-hosted voice assistant on $50 ESP32 hardware with Amazon Echo-competitive speed, local speech processing, and Apache 2.0 license.",
+   "url": "https://heywillow.org/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107336004",
+   "name": "Ycode",
+   "desc": "Open-source visual website builder and CMS to design, host and update custom websites, self-hosted or on managed Ycode Cloud.",
+   "url": "https://www.ycode.com/",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_179737736107336005",
+   "name": "Yogurt",
+   "desc": "Private AI meeting notes that run locally on Mac, Windows and Linux with no bot joining the call. Free and open source.",
+   "url": "https://yogurt.so/",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_179737736107336006",
+   "name": "YouDub-webui",
+   "desc": "Open-source local tool that dubs and subtitles YouTube or Bilibili videos with Whisper transcription, voice cloning and Demucs separation on your own hardware.",
+   "url": "https://github.com/liuzhao1225/YouDub-Desktop",
+   "cat": "ai_video"
+  },
+  {
+   "name": "sherpa-onnx",
+   "url": "https://github.com/k2-fsa/sherpa-onnx",
+   "cat": "ai_voice",
+   "desc": "Offline speech toolkit (ASR, TTS, diarization, VAD, enhancement) using onnxruntime; runs on embedded devices, mobile, and servers with bindings for 12 languages.",
+   "license": "Apache-2.0",
+   "id": "it_a481929d5d30c8d08a20"
+  },
+  {
+   "name": "Pillow",
+   "url": "https://github.com/python-pillow/Pillow",
+   "cat": "media_img",
+   "desc": "Pillow is the friendly PIL fork: a Python imaging library for opening, manipulating, and saving many image file formats.",
+   "id": "it_eb4687cddd0a1b25cfec"
+  },
+  {
+   "name": "assistant-ui",
+   "url": "https://github.com/assistant-ui/assistant-ui",
+   "cat": "design_ui",
+   "desc": "Open-source TypeScript/React library providing prebuilt, shadcn-style UI components (thread, composer, message primitives) for building AI chat interfaces in React apps.",
+   "license": "MIT",
+   "id": "it_fd3f8d7dadaad4f4144c"
+  },
+  {
+   "name": "React Spectrum",
+   "url": "https://github.com/adobe/react-spectrum",
+   "cat": "design_ui",
+   "desc": "React Spectrum: Adobe's React component libraries (React Spectrum, React Aria, React Stately) for building accessible, adaptive UI with WAI-ARIA support and internationalization.",
+   "license": "Apache-2.0",
+   "id": "it_3ff75c9aee4fa0b8a28d"
+  },
+  {
+   "name": "CesiumJS",
+   "url": "https://github.com/CesiumGS/cesium",
+   "cat": "design_maps",
+   "desc": "Open-source JavaScript library for creating 3D globes and 2D maps in the browser using WebGL, supporting 3D Tiles, CZML, and GLTF formats.",
+   "license": "Apache-2.0",
+   "id": "it_07856b3c2bf5eb265499"
+  },
+  {
+   "name": "Marko",
+   "url": "https://github.com/marko-js/marko",
+   "cat": "design_ui",
+   "desc": "HTML-based framework for building interactive web applications with server and client rendering.",
+   "license": "MIT",
+   "id": "it_9ebfbc6b7b2ec64c848b"
+  },
+  {
+   "name": "Radix Primitives",
+   "url": "https://github.com/radix-ui/primitives",
+   "cat": "design_ui",
+   "desc": "Radix Primitives: open-source, accessible React UI component library for building design systems and web apps, maintained by WorkOS.",
+   "license": "MIT",
+   "id": "it_69a7d23f78c19fd07da5"
+  },
+  {
+   "name": "FilmCraft",
+   "url": "https://github.com/storytold/filmcraft",
+   "cat": "media_video",
+   "desc": "Nonlinear video editor written in Rust, part of the ArtCraft suite.",
+   "id": "it_9cbee82d189f9c3dd4b4"
+  },
+  {
+   "name": "Image Toolbox",
+   "url": "https://github.com/T8RIN/ImageToolbox",
+   "cat": "media_img",
+   "desc": "Android image manipulation app with crop, filters, OCR, background removal, upscaling, and format conversion, built with Kotlin and Jetpack Compose.",
+   "license": "Apache-2.0",
+   "id": "it_53d90cbc14e74193533e"
+  },
+  {
+   "name": "Open UI",
+   "url": "https://github.com/21ar/open-ui",
+   "cat": "design_ui",
+   "desc": "Curated examples of real-world UI interactions, motion patterns and design guides for developers and designers.",
+   "id": "it_b624c9f12d4783495a25"
+  },
+  {
+   "name": "Devicon",
+   "url": "https://github.com/devicons/devicon",
+   "cat": "design_icons",
+   "desc": "SVG icons and an icon font for programming languages, frameworks and developer tools.",
+   "license": "MIT",
+   "id": "it_9f7ab9a618a49ac51cf2"
+  },
+  {
+   "name": "kepler.gl",
+   "url": "https://github.com/keplergl/kepler.gl",
+   "cat": "design_maps",
+   "desc": "Interactive geospatial analysis and visualization of large location datasets.",
+   "license": "MIT",
+   "id": "it_3e7eb9cd899090f7fe1c"
+  },
+  {
+   "name": "OpenLayers",
+   "url": "https://github.com/openlayers/openlayers",
+   "cat": "design_maps",
+   "desc": "JavaScript library for interactive web maps with tiles, vector layers and geographic data.",
+   "license": "BSD-2-Clause",
+   "id": "it_4df5d5d77ca596003088"
+  },
+  {
+   "name": "React Native Maps",
+   "url": "https://github.com/react-native-maps/react-native-maps",
+   "cat": "design_maps",
+   "desc": "React Native map components for iOS and Android with markers, overlays and geographic shapes.",
+   "license": "MIT",
+   "id": "it_9b2cd0855b1c57d5cbaf"
+  },
+  {
+   "name": "NeMo Speech",
+   "cat": "ai_voice",
+   "desc": "NVIDIA NeMo toolkit for training and running speech recognition, synthesis and speaker processing models.",
+   "url": "https://github.com/NVIDIA-NeMo/Speech",
+   "license": "Apache-2.0",
+   "id": "it_751b792a392ad3178e07"
+  },
+  {
+   "name": "PersonaPlex",
+   "cat": "ai_voice",
+   "desc": "NVIDIA full-duplex conversational speech model for simultaneous listening and speaking with configurable voice and persona.",
+   "url": "https://github.com/NVIDIA/personaplex",
+   "license": "MIT",
+   "id": "it_9c448baee0244c1c0599"
+  },
+  {
+   "name": "SANA",
+   "cat": "ai_video",
+   "desc": "Generative models and training and inference tools from NVIDIA for image and video synthesis.",
+   "url": "https://github.com/NVlabs/Sana",
+   "license": "Apache-2.0",
+   "id": "it_3ca7cdf91de1e23784e8"
+  },
+  {
+   "name": "TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "github": "https://github.com/dkaraush/tinyasr",
+   "website": "https://dkaraush.github.io/tinyasr/web/",
+   "cat": "ai_voice",
+   "desc": "Lightweight on-device speech recognition library with INT4 models of about 30-38 MiB for 75 languages, including Russian and Ukrainian; runs on mobile, desktop and in the browser.",
+   "tags": [
+    "speech recognition",
+    "asr",
+    "on-device",
+    "webassembly"
+   ],
+   "license": "GPL-3.0",
+   "free": "oss",
+   "id": "it_d12f3d3bfcca9134c710"
+  },
+  {
+   "id": "it_341224418e1eb3531fda",
+   "name": "iLoveIMG",
+   "desc": "Free web app to resize, crop, compress, convert and edit images in seconds.",
+   "url": "https://www.iloveimg.com/",
+   "cat": "media_img",
+   "tags": [
+    "images",
+    "converter",
+    "editor"
+   ]
+  },
+  {
+   "id": "it_a1c67a4f58fcfa363c1c",
+   "name": "Google Photos",
+   "desc": "Google photo library with backup, search, albums and AI editing features like Magic Eraser.",
+   "url": "https://photos.google.com/",
+   "cat": "media_img",
+   "tags": [
+    "photos",
+    "google",
+    "storage"
+   ]
+  },
+  {
+   "id": "it_33f028e785cf1bdc8754",
+   "name": "Wondershare",
+   "desc": "Creative software maker behind Filmora video editor, PDF, data and AI-powered content tools.",
+   "url": "https://wondershare.com/",
+   "cat": "media_video",
+   "tags": [
+    "video",
+    "pdf",
+    "creative"
+   ]
+  },
+  {
+   "id": "it_c18b75894ae97ce595c4",
+   "name": "CapCut",
+   "desc": "Free online and desktop video editor with AI tools for auto captions, trimming and effects.",
+   "url": "https://www.capcut.com/",
+   "cat": "media_video",
+   "tags": [
+    "video-editor",
+    "captions",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_31e16ade5938aa5d6bf8",
+   "name": "YouTube",
+   "desc": "Video sharing platform to watch, upload and live stream videos, with AI tools for creators.",
+   "url": "https://www.youtube.com/",
+   "cat": "media_video",
+   "tags": [
+    "video",
+    "streaming",
+    "google"
+   ]
+  },
+  {
+   "id": "it_2e6e84217f3177f640d4",
+   "name": "VEED",
+   "desc": "AI video creation and editing platform for talking heads, auto captions, translation and generation.",
+   "url": "https://www.veed.io/",
+   "cat": "ai_video",
+   "tags": [
+    "video",
+    "ai",
+    "captions"
+   ]
+  },
+  {
+   "id": "it_56b4d19de161c7c40112",
+   "name": "Higgsfield AI",
+   "desc": "AI-native creative suite for generating videos, images, avatars and voice content from text prompts.",
+   "url": "https://higgsfield.ai/",
+   "cat": "ai_video",
+   "tags": [
+    "video",
+    "images",
+    "generation"
+   ]
+  },
+  {
+   "id": "it_fdd21c1c8dc5e169ab4d",
+   "name": "Adobe Podcast",
+   "desc": "Adobe's AI audio tools for recording, transcribing, editing, enhancing speech and removing background noise.",
+   "url": "https://podcast.adobe.com/",
+   "cat": "ai_voice",
+   "tags": [
+    "audio",
+    "podcast",
+    "adobe"
+   ]
+  },
+  {
+   "id": "it_159cf0d2e53e4a8ac864",
+   "name": "TurboScribe",
+   "desc": "AI audio and video transcription service with unlimited capacity, translation and speaker identification.",
+   "url": "https://turboscribe.ai/",
+   "cat": "ai_voice",
+   "tags": [
+    "transcription",
+    "audio",
+    "video"
+   ]
+  },
+  {
+   "id": "it_0a329fca35ca2fd0617f",
+   "name": "Photoroom",
+   "desc": "AI photo and video editor for e-commerce: product backgrounds, retouching and listing visuals.",
+   "url": "https://www.photoroom.com/",
+   "cat": "ai_image",
+   "tags": [
+    "photo-editor",
+    "ecommerce",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_c5c48aad72b896a1a55d",
+   "name": "Cutout.pro",
+   "desc": "AI visual editing platform: background removal, photo enhancement, image generation and video tools.",
+   "url": "https://www.cutout.pro/",
+   "cat": "ai_image",
+   "tags": [
+    "background-removal",
+    "image-editing",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_dff62cdcb4fd3ec08988",
+   "name": "Pixelcut",
+   "desc": "Free AI photo editor and design tool for background removal, product shots and upscaling.",
+   "url": "https://www.pixelcut.ai/",
+   "cat": "ai_image",
+   "tags": [
+    "photo-editor",
+    "background-removal",
+    "ai"
+   ]
+  },
+  {
+   "id": "it_e6e47479c957d8e607c4",
+   "name": "SeaArt",
+   "desc": "AI creativity community for generating art, videos, anime images and chatting with characters.",
+   "url": "https://www.seaart.ai/",
+   "cat": "ai_image",
+   "tags": [
+    "art",
+    "anime",
+    "community"
+   ]
+  },
+  {
+   "id": "it_0057f6b6bfbbb3c5da4c",
+   "name": "PixAI",
+   "desc": "AI art and anime image generation platform with community models, LoRA training and tools.",
+   "url": "https://pixai.art/",
+   "cat": "ai_image",
+   "tags": [
+    "art",
+    "anime",
+    "generation"
+   ]
+  },
+  {
+   "id": "it_6df54a78a037c1eecf30",
+   "name": "Dreamina",
+   "desc": "CapCut's AI-native creative platform for AI video, image generation and short dramas.",
+   "url": "https://dreamina.capcut.com/",
+   "cat": "ai_image",
+   "tags": [
+    "video",
+    "images",
+    "capcut"
+   ]
+  },
+  {
+   "id": "it_f37c796b88ea23fbc44c",
+   "name": "Jimeng AI",
+   "desc": "ByteDance's Jimeng AI creation platform for AI painting and video generation with a community.",
+   "url": "https://jimeng.jianying.com/",
+   "cat": "ai_image",
+   "tags": [
+    "images",
+    "video",
+    "bytedance"
+   ]
+  },
+  {
+   "id": "it_924cc9ebf8a374b2fbbc",
+   "name": "Magnific",
+   "desc": "AI image upscaler and enhancer, now part of Freepik, with style transfer and creative generators.",
+   "url": "https://www.magnific.com/",
+   "cat": "ai_image",
+   "tags": [
+    "upscaler",
+    "images",
+    "freepik"
+   ]
+  },
+  {
+   "id": "it_1e05c8062d9a30ff3e91",
+   "name": "BandLab",
+   "desc": "Cloud music creation platform for recording, mixing, sharing and collaborating on songs.",
+   "url": "https://www.bandlab.com/",
+   "cat": "media",
+   "tags": [
+    "music",
+    "daw",
+    "collaboration"
+   ]
+  },
+  {
+   "id": "it_c2bb965911cab07e7349",
+   "name": "Google Maps",
+   "desc": "Google's web mapping service for navigation, local search, directions and street view.",
+   "url": "https://maps.google.com/",
+   "cat": "design_maps",
+   "tags": [
+    "maps",
+    "navigation",
+    "google"
+   ]
+  },
+  {
+   "id": "it_a56487798afb7c21d5c3",
+   "name": "AffectUI",
+   "desc": "Open-source React UI kit for AI agents: components for agent trees, tool calls, traces, handoffs and approvals, installed via shadcn or MCP.",
+   "url": "https://github.com/flohoeller/affectui",
+   "cat": "design_ui",
+   "tags": [
+    "react",
+    "ui",
+    "agents",
+    "open-source"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_87001a475e476d1b0b0c",
+   "name": "GSAP",
+   "desc": "GreenSock Animation Platform: high-performance JavaScript animation library for any JS project; free with every plugin included.",
+   "url": "https://github.com/greensock/GSAP",
+   "cat": "design_anim",
+   "tags": [
+    "animation",
+    "javascript",
+    "library",
+    "web"
+   ]
+  },
+  {
+   "id": "it_cea4ec9799f2f55bb7ec",
+   "name": "OpenAI.fm",
+   "desc": "Open-source demo for the OpenAI Speech API: try text-to-speech voices, tune instructions and build voice experiences in the browser.",
+   "url": "https://github.com/openai/openai-fm",
+   "cat": "ai_voice",
+   "tags": [
+    "tts",
+    "speech",
+    "openai",
+    "demo"
+   ],
+   "free": "oss"
+  },
+  {
+   "id": "it_2dec547e29a8c5d8bd55",
+   "name": "Sora Sample App",
+   "desc": "OpenAI sample app to get started with the Video API and Sora: generate and remix AI videos from prompts and images.",
+   "url": "https://github.com/openai/openai-sora-sample-app",
+   "cat": "ai_video",
+   "tags": [
+    "sora",
+    "video",
+    "api",
+    "sample"
+   ],
+   "free": "oss"
+  },
+  {
+   "name": "voice-pro",
+   "url": "https://github.com/abus-aikorea/voice-pro",
+   "cat": "ai_voice",
+   "desc": "Gradio WebUI for TTS (Edge-TTS, kokoro), zero-shot voice cloning (E2/F5-TTS, CosyVoice), Whisper transcription, translation, and audio processing.",
+   "license": "GPL-3.0",
+   "id": "it_27021fae40ce7c1bc345"
+  },
+  {
+   "name": "mapbox-gl-js",
+   "url": "https://github.com/mapbox/mapbox-gl-js",
+   "cat": "design_maps",
+   "desc": "JavaScript library for interactive, customizable vector maps in the browser, rendering Mapbox styles and vector tiles via WebGL.",
+   "id": "it_e1f48d5e5c4ed0d095b8"
+  },
+  {
+   "name": "MudBlazor",
+   "url": "https://github.com/MudBlazor/MudBlazor",
+   "cat": "design_ui",
+   "desc": "MudBlazor is a Material Design component library for Blazor (.NET), written entirely in C# with minimal JavaScript, offering UI components like DataGrid for web apps.",
+   "license": "MIT",
+   "id": "it_4283c2f043b168332e30"
+  }
+ ]
+}
